@@ -8,9 +8,9 @@
 ## VS Code Pointers
 
 * [VS Code Website](https://code.visualstudio.com/)
-* [VS Code Github](https://github.com/microsoft/vscode/blob/main/README.md)
 * [VS Code Documentation](https://code.visualstudio.com/docs)
 * [VS Code Download](https://code.visualstudio.com/Download)
+* [VS Code Github](https://github.com/microsoft/vscode/blob/main/README.md)
 
 ***
 
