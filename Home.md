@@ -1,6 +1,8 @@
 # Welcome to the AI for Public Health Professionals wiki!
 
+<img src="https://github.com/ua-datalab/AI-for-Public-Health-Professionals/blob/main/images/Firefly_Healthcare1%20.jpg?raw=true" width=640>
 
+(Image generated with Adobe Firefly)
 ***
 
 AI toolbox for participants:
