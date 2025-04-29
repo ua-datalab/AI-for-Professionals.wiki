@@ -4,6 +4,8 @@
 
 [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are [interactive web applications](https://en.wikipedia.org/wiki/Web_application) that allow you to create and share documents containing live code, text, visualizations, and other computational outputs. They are a popular tool for data science, programming, and data exploration due to their ability to combine code, documentation, and visualizations in a single, easily shareable format. 
 
+[Jupyter Lab](https://jupyter.org/) is the new notebook interface, while Jupyter Notebook is the original classic interface.
+
 **Key Features and Benefits:**
 
 * **[Interactive Computing](https://en.wikipedia.org/wiki/Interactive_computing):**
@@ -33,6 +35,15 @@ You have at least two options to run a Jupyter Notebook:
 * Online: [Google Colab](https://colab.research.google.com/)
 * Local installation: [Anaconda miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main)
 
+## More learning resources
+* [Jupyter Lab Documentation](https://jupyterlab.readthedocs.io/en/latest/)
+* [Mastering JupyterLab](https://nocomplexity.com/documents/jupyterlab/intro.html) 
+* [How to Use Jupyter Notebooks](https://www.datacamp.com/tutorial/tutorial-jupyter-notebook)
+* [An introduction to Jupyter Notebooks/Jupyter Lab](https://github.com/clizarraga-UAD7/Workshops/wiki/Jupyter-Notebooks)
+
+## Cheat Sheets
+* [Markdown for Jupyter](https://www.ibm.com/docs/en/watson-studio-local/1.2.3?topic=notebooks-markdown-jupyter-cheatsheet)
+* [Jupyter Notebook](https://www.datacamp.com/cheat-sheet/jupyter-notebook-cheat-sheet)
 
 ***
 
