@@ -4,7 +4,7 @@
 ***
 
 AI toolbox for participants:
-* VSCode
+* [Visual Studio Code (VS Code)](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Visual-Studio-Code)
 * [Jupyter Notebooks](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Jupyter-Notebooks) 
 * KNIME
 * Orange
