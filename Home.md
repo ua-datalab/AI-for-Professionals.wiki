@@ -5,7 +5,7 @@
 
 AI toolbox for participants:
 * VSCode
-* Jupyter 
+* [Jupyter Notebooks](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Jupyter-Notebooks) 
 * KNIME
 * Orange
 * QGIS
