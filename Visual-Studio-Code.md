@@ -9,8 +9,15 @@
 
 * [VS Code Website](https://code.visualstudio.com/)
 * [VS Code Documentation](https://code.visualstudio.com/docs)
-* [VS Code Download](https://code.visualstudio.com/Download)
 * [VS Code Github](https://github.com/microsoft/vscode/blob/main/README.md)
+
+## Running VS Code options 
+
+There are at least two options to run VS Code:
+* Online: [Github Codespaces](https://github.com/features/codespaces) | [Getting started with Github Codespaces](https://docs.github.com/en/codespaces/quickstart) 
+* Local: [VS Code Download](https://code.visualstudio.com/Download) 
+
+
 
 ***
 
