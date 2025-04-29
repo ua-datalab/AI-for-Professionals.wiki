@@ -25,4 +25,17 @@ In essence, Jupyter Notebooks are a powerful tool for:
 * **Data Science and Analytics:** Exploring, visualizing, and analyzing data.
 * **Code Documentation:** Explaining the logic and intent behind your code.
 * **Education and Learning:** Teaching and demonstrating programming concepts.
-* **Collaboration:** Sharing your work with others in a clear and organized ways.
+* **Collaboration:** Sharing your work with others in a clear and organized way.
+
+## Running Jupyter Notebooks
+
+You have at least two options to run a Jupyter Notebook:
+* Online: [Google Colab](https://colab.research.google.com/)
+* Local installation: [Anaconda miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main)
+
+
+***
+
+Created: 04/29/2025 (C. Lizárraga)
+
+Updated: 04/29/2025 (C. Lizárraga)
