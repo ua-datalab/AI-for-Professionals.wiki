@@ -19,19 +19,16 @@ AI toolbox for participants:
 **Databases:**
 * DuckDB
 
-Access to AI VERDE LLM (for duration of workshop)
-
-Commercial/free tools: 
-
 **Visualization:**
 * Tableau, PowerBI, Shiny, 
 * Streamlit, Gradio
 
 **Generative AI models:**
 * ChatGPT, Gemini, Claude
-* Google NotebookLM
+* AI Verde local models
 
 **AI research support tools:**
+* Google NotebookLM
 * Elicit, Research Rabbit 
 
 
