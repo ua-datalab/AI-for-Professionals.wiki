@@ -49,7 +49,7 @@ The open-source nature and community hub foster collaboration and knowledge shar
 * **Cost-Effectiveness:**
 KNIME is free and open-source, reducing the cost of data science tools and infrastructure. 
 
-In summary, KNIME is a versatile and powerful platform for data science and analytics, offering a low-code/no-code approach, a flexible and extensible environment, and a strong community.
+In summary, [**KNIME**](https://www.knime.com/knime-analytics-platform) is a versatile and powerful platform for data science and analytics, offering a low-code/no-code approach, a flexible and extensible environment, and a strong community.
 
 ***
 
