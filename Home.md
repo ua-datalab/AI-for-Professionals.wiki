@@ -12,7 +12,7 @@ AI toolbox for participants:
 * [Jupyter Notebooks](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Jupyter-Notebooks) 
 
 **Data analysis platforms:**
-* KNIME
+* [KNIME](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/KNIME)
 * Orange
 
 **Geospatial applications:**
