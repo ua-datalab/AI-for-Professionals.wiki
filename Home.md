@@ -14,6 +14,7 @@ AI toolbox for participants:
 **Data analysis platforms:**
 * [KNIME](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/KNIME)
 * Orange
+* OpenRefine
 
 **Geospatial applications:**
 * QGIS
