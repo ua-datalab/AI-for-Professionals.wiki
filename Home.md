@@ -37,6 +37,7 @@
 
 ### Datasets
 * [Global.health](https://global.health/)
+* [Synthea: Synthetic Patient Generator](https://synthetichealth.github.io/synthea/)
 * [A synthetic healthcare dataset](https://github.com/imranbdcse/healthcaredatasets)
 
 
