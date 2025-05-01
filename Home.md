@@ -23,6 +23,7 @@
 * DuckDB
 
 ### Data Visualization
+* [Data-to-Viz.com](https://www.data-to-viz.com/), [Exploratory](https://exploratory.io/)
 * Tableau, PowerBI, Shiny 
 * Streamlit, Gradio
 
