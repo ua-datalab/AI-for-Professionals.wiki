@@ -5,34 +5,37 @@
 (Image generated with Adobe Firefly)
 ***
 
-AI toolbox for participants:
+## AI toolbox for participants
 
-**Code development:**
+### Code development
 * [Visual Studio Code (VS Code)](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Visual-Studio-Code)
 * [Jupyter Notebooks](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Jupyter-Notebooks) 
 
-**Data analysis platforms:**
+### Data analysis platforms
 * [KNIME](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/KNIME)
 * Orange
 * OpenRefine
 
-**Geospatial applications:**
+### Geospatial applications
 * QGIS
 
-**Databases:**
+### Databases
 * DuckDB
 
-**Visualization:**
-* Tableau, PowerBI, Shiny, 
+### Data Visualization
+* Tableau, PowerBI, Shiny 
 * Streamlit, Gradio
 
-**Generative AI models:**
+### Generative AI models
 * ChatGPT, Gemini, Claude
 * AI Verde local models
 
-**AI research support tools:**
+### AI research support tools
 * Google NotebookLM
 * Elicit, Research Rabbit, Scite.ai, SciSpace, PDF.ai
+
+### Datasets
+* [Global.health](https://global.health/)
 
 
 Notebooks with exercise examples
