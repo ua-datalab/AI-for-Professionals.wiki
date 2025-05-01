@@ -32,7 +32,7 @@ AI toolbox for participants:
 
 **AI research support tools:**
 * Google NotebookLM
-* Elicit, Research Rabbit 
+* Elicit, Research Rabbit, Scite.ai, SciSpace, PDF.ai
 
 
 Notebooks with exercise examples
