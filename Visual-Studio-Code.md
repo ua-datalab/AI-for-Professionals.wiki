@@ -23,7 +23,53 @@ There are at least two options to run VS Code:
 
 ### VSCode overview and installation
 
+Visual Studio Code (VSCode) is a popular, free source-code editor developed by Microsoft. Here's an overview and installation guide:
+
+**Overview**
+
+- Lightweight yet powerful code editor with built-in debugging support, Git integration, and syntax highlighting
+- Extensive marketplace with thousands of extensions to add functionality
+- Supports multiple programming languages and frameworks
+- Features intelligent code completion, linting, and integrated terminal
+
+**Installation Steps**
+
+1. Visit [code.visualstudio.com](http://code.visualstudio.com)
+1. Download the appropriate version for your operating system (Windows, macOS, or Linux)
+1. Run the installer and follow the installation wizard
+1. Launch VSCode after installation
+
+After installation, you can customize VSCode by:
+
+- Installing extensions for your preferred programming languages
+- Configuring settings to match your coding preferences
+- Setting up keyboard shortcuts
+
 ### Healthcare-specific extensions (Python, Jupyter, CSV viewers)
+
+Here are some useful VSCode extensions for healthcare and biomedical data analysis:
+
+**Data Analysis Extensions**
+
+- [Python](https://en.wikipedia.org/wiki/Python_(programming_language)): Essential for [data processing](https://en.wikipedia.org/wiki/Data_processing), [data analysis](https://en.wikipedia.org/wiki/Data_analysis), and [data visualization]() in healthcare
+- [R](https://en.wikipedia.org/wiki/R_(programming_language)): [programming language](https://en.wikipedia.org/wiki/Programming_language) for [statistical computing](https://en.wikipedia.org/wiki/Statistical_computing) and [data visualization](https://en.wikipedia.org/wiki/Data_and_information_visualization). 
+- [Jupyter](https://en.wikipedia.org/wiki/Project_Jupyter): For interactive data analysis and visualization
+- [CSV](https://en.wikipedia.org/wiki/Comma-separated_values)/[Excel](https://en.wikipedia.org/wiki/Microsoft_Excel) Viewer: For handling patient and clinical data spreadsheets
+- [SQLite Viewer](https://en.wikipedia.org/wiki/SQLite): For managing healthcare databases
+
+**Bioinformatics Extensions**
+
+- [Nextflow](https://en.wikipedia.org/wiki/Nextflow): For managing bioinformatics workflows and pipelines
+- [SnakeMake](https://snakemake.github.io/): For automating data analysis workflows
+- [Markdown/GitHub Wiki Support](https://en.wikipedia.org/wiki/Markdown): For documentation and collaboration
+
+**Visualization Extensions**
+
+- [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) and [Seaborn](https://seaborn.pydata.org/) Integration: For creating statistical plots and visualizations
+- [Ggplot2](https://en.wikipedia.org/wiki/Ggplot2)
+- [Plotly](https://en.wikipedia.org/wiki/Plotly): For interactive medical data visualization
+
+
 
 ## Basic Setup 
 
