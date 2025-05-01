@@ -17,6 +17,33 @@ There are at least two options to run VS Code:
 * Online: [Github Codespaces](https://github.com/features/codespaces) | [Getting started with Github Codespaces](https://docs.github.com/en/codespaces/quickstart) 
 * Local: [VS Code Download](https://code.visualstudio.com/Download) 
 
+***
+
+## Introduction
+
+### VSCode overview and installation
+
+### Healthcare-specific extensions (Python, Jupyter, CSV viewers)
+
+## Basic Setup 
+
+### Creating a healthcare project workspace
+
+### Setting up Python environment with healthcare libraries
+
+### Configuring version control for collaborative clinical research
+
+
+## Hands-on Exercise: Patient Data Analysis
+
+### Import anonymized patient dataset
+
+### Write code to filter patients by diagnosis categories
+
+### Calculate basic statistics on patient demographics
+
+### Visualize treatment outcomes
+
 
 
 ***
