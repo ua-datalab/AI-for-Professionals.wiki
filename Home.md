@@ -37,6 +37,7 @@
 
 ### Datasets
 * [Global.health](https://global.health/)
+* [A synthetic healthcare dataset](https://github.com/imranbdcse/healthcaredatasets)
 
 
 Notebooks with exercise examples
