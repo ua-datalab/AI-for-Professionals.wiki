@@ -51,27 +51,27 @@ Here are some useful VSCode extensions for healthcare and biomedical data analys
 
 **Data Analysis Extensions**
 
-- [Python](https://code.visualstudio.com/docs/languages/python): Essential for [data processing](https://en.wikipedia.org/wiki/Data_processing), [data analysis](https://en.wikipedia.org/wiki/Data_analysis), and [data visualization]() in healthcare
+- [Python](https://code.visualstudio.com/docs/languages/python): Essential for [data processing](https://en.wikipedia.org/wiki/Data_processing), [data analysis](https://en.wikipedia.org/wiki/Data_analysis), and [data visualization](https://en.wikipedia.org/wiki/Data_visualization) in healthcare.
 - [R](https://code.visualstudio.com/docs/languages/r): [programming language](https://en.wikipedia.org/wiki/Programming_language) for [statistical computing](https://en.wikipedia.org/wiki/Statistical_computing) and [data visualization](https://en.wikipedia.org/wiki/Data_and_information_visualization). 
 - [Jupyter Notebooks](https://code.visualstudio.com/docs/datascience/jupyter-notebooks): For interactive data analysis and visualization
-- [Rainbow CSV](https://open-vsx.org/extension/mechatroner/rainbow-csv): For opening comma (.csv), tab (.tsv), semicolon and pipe-separated values files.
-- [Excel Viewer](https://marketplace.visualstudio.com/items?itemName=GrapeCity.gc-excelviewer): For handling patient and clinical data spreadsheets
-- [YAML](https://en.wikipedia.org/wiki/YAML): For configuration files
-- [Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph): For visualizing [Git](https://en.wikipedia.org/wiki/Git) history
-- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) - For enhanced Git capabilities
-- [SQLite Viewer](https://marketplace.visualstudio.com/items?itemName=qwtel.sqlite-viewer): For managing healthcare databases
+- [Rainbow CSV](https://open-vsx.org/extension/mechatroner/rainbow-csv): For opening comma (`.csv`), tab (`.tsv`), semicolon, and pipe-separated values files.
+- [Excel Viewer](https://marketplace.visualstudio.com/items?itemName=GrapeCity.gc-excelviewer): For handling patient and clinical data spreadsheets.
+- [YAML](https://en.wikipedia.org/wiki/YAML): For configuration files.
+- [Git Graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph): For visualizing [Git](https://en.wikipedia.org/wiki/Git) history.
+- [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens) - For enhanced Git capabilities.
+- [SQLite Viewer](https://marketplace.visualstudio.com/items?itemName=qwtel.sqlite-viewer): For managing healthcare databases.
 
 **Bioinformatics Extensions**
 
-- [Nextflow](https://en.wikipedia.org/wiki/Nextflow): For managing bioinformatics workflows and pipelines
-- [SnakeMake](https://snakemake.github.io/): For automating data analysis workflows
-- [Markdown/GitHub Wiki Support](https://en.wikipedia.org/wiki/Markdown): For documentation and collaboration
+- [Nextflow](https://en.wikipedia.org/wiki/Nextflow): For managing bioinformatics workflows and pipelines.
+- [SnakeMake](https://snakemake.github.io/): For automating data analysis workflows.
+- [Markdown/GitHub Wiki Support](https://en.wikipedia.org/wiki/Markdown): For documentation and collaboration.
 
 **Visualization Extensions**
 
-- [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) and [Seaborn](https://seaborn.pydata.org/) Integration: For creating statistical plots and visualizations
-- [Ggplot2](https://en.wikipedia.org/wiki/Ggplot2)
-- [Plotly](https://en.wikipedia.org/wiki/Plotly): For interactive medical data visualization
+- [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib) and [Seaborn](https://seaborn.pydata.org/) Integration: For creating statistical plots and visualizations.
+- [Ggplot2](https://en.wikipedia.org/wiki/Ggplot2): [data visualization](https://en.wikipedia.org/wiki/Data_visualization) [package](https://en.wikipedia.org/wiki/R_package) for the [statistical programming](https://en.wikipedia.org/wiki/Computational_statistics) language [R](https://en.wikipedia.org/wiki/R_(programming_language)).
+- [Plotly](https://en.wikipedia.org/wiki/Plotly): For interactive medical data visualization.
 
 
 
