@@ -33,14 +33,15 @@
 * [DuckDB](https://duckdb.org/). [DuckDB](https://en.wikipedia.org/wiki/DuckDB) is a high-performance, embedded, in-process, [OLAP (Online Analytical Processing)](https://en.wikipedia.org/wiki/Online_analytical_processing) relational database management system ([RDBMS](https://en.wikipedia.org/wiki/Relational_database#RDBMS)) that is designed for data analysis.
 
 ### Data Visualization
-* [Data-to-Viz.com](https://www.data-to-viz.com/), [Exploratory](https://exploratory.io/)
-* [Tableau](https://www.tableau.com/)
-* [PowerBI](https://app.powerbi.com/)
-* [Shiny](https://shiny.posit.co/) 
-* [plotly](https://dash.plotly.com/)
-* [Google Looker Studio](https://lookerstudio.google.com/navigation/reporting)
-* [Streamlit](https://streamlit.io/) 
-* [Gradio](https://www.gradio.app/)
+* [Data-to-Viz.com](https://www.data-to-viz.com/). From Data to Viz leads you to the most appropriate graph for your data. It links to the code to build it and lists common caveats you should avoid.
+* [Exploratory](https://exploratory.io/). Exploratory’s Simple UI experience makes it possible for anyone to use Data Science to explore data quickly, discover deeper insights, and communicate effectively.
+* [Tableau](https://www.tableau.com/). [Tableau](https://en.wikipedia.org/wiki/Tableau_Software) is a visual analytics platform and business intelligence (BI) software that helps users visualize, analyze, and share data.
+* [PowerBI](https://app.powerbi.com/). [Power BI](https://en.wikipedia.org/wiki/Microsoft_Power_BI) is a suite of business analytics services and software from Microsoft designed to help users visualize and analyze data to gain insights and make informed decisions.
+* [Shiny](https://shiny.posit.co/). A [Shiny app](https://en.wikipedia.org/wiki/Shiny_(web_framework)) is an interactive web application built using the [Shiny framework](https://shiny.posit.co/r/getstarted/), which is part of the R programming language. 
+* [plotly](https://dash.plotly.com/). [Plotly](https://en.wikipedia.org/wiki/Plotly) provides online graphing, analytics, and statistics tools for individuals and collaboration, as well as scientific graphing libraries for [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), [R](https://en.wikipedia.org/wiki/R_(programming_language)), [MATLAB](https://en.wikipedia.org/wiki/MATLAB), [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)), and others.
+* [Google Looker Studio](https://lookerstudio.google.com/navigation/reporting). [Looker Studio](https://en.wikipedia.org/wiki/Looker_Studio) is a free, web-based data visualization and reporting tool from Google [Cloud](https://cloud.google.com/looker/docs/studio) that allows users to create interactive dashboards and reports from various data sources.
+* [Streamlit](https://streamlit.io/). [Streamlit](https://docs.streamlit.io/) is an open-source Python library that makes it easy to build and share interactive, data-rich web apps. 
+* [Gradio](https://www.gradio.app/). [Gradio](https://www.gradio.app/guides/quickstart) is a Python library that simplifies building interactive web applications, particularly for machine learning demos and applications. 
 
 ### Generative AI models
 * ChatGPT, Gemini, Claude
