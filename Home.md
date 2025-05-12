@@ -5,6 +5,18 @@
 (Image generated with Adobe Firefly)
 ***
 
+## AI Tools
+
+mindmap
+    Root
+        A[A]
+        :::urgent large
+        B(B)
+        C
+
+
+
+
 ## AI toolbox for participants
 
 ### Code development
