@@ -42,6 +42,8 @@ mindmap
       Claude
       Gemini
       Perplexity AI
+      Open Source LLM
+         UArizona AI Verde
       UA AI Verde Models
     id(**Collaborative Research <br/> #38; Information Gathering**)
       Elicit
