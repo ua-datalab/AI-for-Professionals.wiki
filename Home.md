@@ -7,11 +7,11 @@
 ***
 -->
 
-## AI Tools
+## AI Enhanced Tools
 
 ```mermaid
 mindmap
-  ((**AI Toolkit**))
+  ((**AI Enhanced Toolkit**))
     id(**Code Development**)
       Visual Studio Code
       Jupyter Notebooks
