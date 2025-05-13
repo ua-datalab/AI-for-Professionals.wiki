@@ -7,13 +7,56 @@
 
 ## AI Tools
 
+```mermaid
 mindmap
-    Root
-        A[A]
-        :::urgent large
-        B(B)
-        C
-
+  ((AI Toolkit))
+    id(Code Development)
+      Visual Studio Code
+      Jupyter Notebooks
+    id(Data Analysis Platforms)
+      KNIME
+      OpenRefine
+      Orange
+    id(Machine Learning <br/> Deep Learning)
+      Scikit-Learn
+      PyTorch
+      Tensorflow
+    id(Natural Language Processing <br/> NLP)
+      SpaCy
+      NLTK
+    id(Geospatial Analysis)
+      QGIS
+    id(Databases)
+      Duckdb
+    id(Data Visualization)
+      Data-to-Viz
+      Google Looker Studio 
+      PowerBI
+      Plotly
+      Shiny
+      Tableau
+    id(Generating Ideas)
+      ChatGPT
+      Claude
+      Gemini
+      Perplexity AI
+      UA AI Verde Models
+    id(Collaborative Research <br/> #38; Information Gathering)
+      Elicit
+      Google Notebook
+      Research Rabbit
+      SciSpace
+      Scite
+      Semantic Search
+    id(Project Documentation)
+      GitHub Pages
+      Google Docs
+      Notion
+    id(Brainstorming <br/> #38; Mind Mapping)
+      NotebookLM
+      Miro
+      MindMeister
+```
 
 
 
