@@ -11,7 +11,7 @@
 mindmap
   ((**AI Toolkit**))
     id(**Code Development**)
-      <a href='https://www.google.com'>Visual Studio Code</a>
+      Visual Studio Code
       Jupyter Notebooks
     id(**Data Analysis Platforms**)
       KNIME
