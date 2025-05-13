@@ -40,10 +40,10 @@ mindmap
     id(**Generating Ideas**)
       ChatGPT
       Claude
-      Gemini
-      Perplexity AI
       Open Source LLMs
          UArizona AI Verde
+      Gemini
+      Perplexity AI
     id(**Collaborative Research <br/> #38; Information Gathering**)
       Elicit
       Google Notebook
