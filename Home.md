@@ -12,7 +12,7 @@ mindmap
   ((**AI Toolkit**))
     id(**Code Development**)
       <a href='https://www.google.com'>Visual Studio Code</a>
-      [Jupyter Notebooks](https://www.google.com)
+      Jupyter Notebooks
     id(**Data Analysis Platforms**)
       KNIME
       OpenRefine
