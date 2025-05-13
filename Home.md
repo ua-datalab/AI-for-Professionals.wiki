@@ -1,9 +1,11 @@
 # AI for Public Health Professionals Tools!
 
+<!--
 <img src="https://github.com/ua-datalab/AI-for-Public-Health-Professionals/blob/main/images/Firefly_Healthcare1%20.jpg?raw=true" width=640>
 
 (Image generated with Adobe Firefly)
 ***
+-->
 
 ## AI Tools
 
@@ -58,7 +60,7 @@ mindmap
       MindMeister
 ```
 
-
+***
 
 ## AI toolbox for participants
 
@@ -118,7 +120,7 @@ Notebooks with exercise examples
 
 Created: 04/29/2025 (C. Lizárraga)
 
-Updated: 04/29/2025 (C. Lizárraga)
+Updated: 05/12/2025 (C. Lizárraga)
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
