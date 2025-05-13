@@ -10,7 +10,7 @@
 ```mermaid
 mindmap
   ((AI Toolkit))
-    id(<a href="https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki#code-development">Code Development</a>)
+    id(<a href='https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki#code-development'>Code Development</a>)
       Visual Studio Code
       Jupyter Notebooks
     id(Data Analysis Platforms)
