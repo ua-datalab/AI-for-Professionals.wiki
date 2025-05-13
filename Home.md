@@ -11,7 +11,7 @@
 
 ```mermaid
 mindmap
-  ((**AI Enhanced Toolkit**))
+  ((**AI Toolkit**))
     id(**Code Development**)
       Visual Studio Code
       Jupyter Notebooks
