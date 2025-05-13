@@ -21,9 +21,11 @@
 - Filter, facet, and cluster data to find and fix inconsistencies
 - Export the cleaned dataset for further analysis or sharing
 
-**3. Three Potential Use Cases**
+**3. Five Potential Use Cases**
 - Clean and standardize patient names, addresses, or diagnoses in survey or registry data
+- Normalizing healthcare survey data for consistent analysis
 - Remove duplicates and merge records in vaccination or appointment logs
+- Auditing and correcting medication lists for inventory management
 - Map free-text disease names to standardized codes (ICD-10, SNOMED, etc.)
 
 **4. Benefits of Using OpenRefine**
