@@ -41,9 +41,9 @@
 - [OpenRefine official documentation and tutorials](https://openrefine.org/docs/)
 - [OpenRefine Community Forum](https://forum.openrefine.org/)
 - [The OpenRefine Cookbook (free download, in-depth how-tos)](https://openrefine.org/publications.html)
-- [OpenRefine for Public Health Data Cleaning (video, 30 min)](https://www.youtube.com/watch?v=xfRv8q2FJt0)
+- [Data Wrangling Made Easy: An Introduction to OpenRefine (video)](https://youtu.be/NzEWc9OydP8?si=8iWWl6Ut4AFXT9Zv)
 - [Library Carpentries: OpenRefine](https://librarycarpentry.github.io/lc-open-refine/)
-- [Practical Data Cleaning with OpenRefine (article, The Data Lab)](https://www.thedatalab.com/news/2020/07/practical-data-cleaning-with-openrefine/)
+
 
 ***
 
