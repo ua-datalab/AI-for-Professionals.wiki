@@ -6,6 +6,8 @@
 
 [OpenRefine](https://openrefine.org/) is an open-source desktop application for data cleanup and transformation to other formats, an activity commonly known as [data wrangling](https://en.wikipedia.org/wiki/Data_wrangling). It is similar to spreadsheet applications and can handle [spreadsheet](https://en.wikipedia.org/wiki/Spreadsheet) file formats such as CSV, but it behaves more like a database.
 
+<img src="https://github.com/ua-datalab/AI-for-Public-Health-Professionals/blob/main/images/OpenRefineExample.png" width=900>
+
 ### OpenRefine: Guide 
 
 **1. Key Features and Capabilities**
