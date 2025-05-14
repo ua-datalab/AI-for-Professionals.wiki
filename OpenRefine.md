@@ -42,7 +42,7 @@
 - [OpenRefine Community Forum](https://forum.openrefine.org/)
 - [The OpenRefine Cookbook (free download, in-depth how-tos)](https://openrefine.org/publications.html)
 - [OpenRefine for Public Health Data Cleaning (video, 30 min)](https://www.youtube.com/watch?v=xfRv8q2FJt0)
-- [“Cleaning Data with OpenRefine”– Carpentries Lesson](https://carpentries-incubator.github.io/openrefine-socialsci/)
+- [Library Carpentries: OpenRefine](https://librarycarpentry.github.io/lc-open-refine/)
 - [Practical Data Cleaning with OpenRefine (article, The Data Lab)](https://www.thedatalab.com/news/2020/07/practical-data-cleaning-with-openrefine/)
 
 ***
