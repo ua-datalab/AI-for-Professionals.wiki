@@ -3,6 +3,7 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/OpenRefine_logo_%282018-present%29.svg/800px-OpenRefine_logo_%282018-present%29.svg.png" width=640>
 
 ***
+
 [OpenRefine](https://openrefine.org/) is an open-source desktop application for data cleanup and transformation to other formats, an activity commonly known as [data wrangling](https://en.wikipedia.org/wiki/Data_wrangling). It is similar to spreadsheet applications and can handle [spreadsheet](https://en.wikipedia.org/wiki/Spreadsheet) file formats such as CSV, but it behaves more like a database.
 
 ### OpenRefine: Guide 
@@ -40,9 +41,8 @@
 - [OpenRefine GitHub](https://github.com/OpenRefine/OpenRefine)
 - [OpenRefine official documentation and tutorials](https://openrefine.org/docs/)
 - [OpenRefine Community Forum](https://forum.openrefine.org/)
-- [The OpenRefine Cookbook (free download, in-depth how-tos)](https://openrefine.org/publications.html)
+- [Library Carpentries: Introduction to OpenRefine](https://librarycarpentry.github.io/lc-open-refine/)
 - [Data Wrangling Made Easy: An Introduction to OpenRefine (video)](https://youtu.be/NzEWc9OydP8?si=8iWWl6Ut4AFXT9Zv)
-- [Library Carpentries: OpenRefine](https://librarycarpentry.github.io/lc-open-refine/)
 
 
 ***
