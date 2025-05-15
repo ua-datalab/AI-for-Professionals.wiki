@@ -106,7 +106,7 @@ mindmap
 * AI Verde local models
 
 ### AI research support tools
-* Google NotebookLM
+* [Google NotebookLM](https://tyson-swetnam.github.io/intro-gpt/notebooklm/)
 * Elicit, Research Rabbit, Scite.ai, SciSpace, PDF.ai
 
 ### Datasets
