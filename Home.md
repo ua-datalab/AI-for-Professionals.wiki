@@ -1,4 +1,4 @@
-# AI for Public Health Professionals Tools!
+# AI Toolkit!
 
 <!--
 <img src="https://github.com/ua-datalab/AI-for-Public-Health-Professionals/blob/main/images/Firefly_Healthcare1%20.jpg?raw=true" width=640>
