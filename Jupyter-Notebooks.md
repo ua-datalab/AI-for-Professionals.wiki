@@ -35,7 +35,10 @@ In essence, Jupyter Notebooks are a powerful tool for:
 ## Running Jupyter Notebooks
 
 To use Jupyter Notebooks, you have two options:
-* Online tools: 
+
+* Online tools: [Google Colab](https://colab.research.google.com/)
+* Local install: [Marimo](https://github.com/marimo-team/marimo); [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main)
+
 
 ***
 
