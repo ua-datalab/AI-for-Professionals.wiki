@@ -102,7 +102,10 @@ mindmap
 * [Gradio](https://www.gradio.app/). [Gradio](https://www.gradio.app/guides/quickstart) is a Python library that simplifies building interactive web applications, particularly for machine learning demos and applications. 
 
 ### Generative AI models
-* ChatGPT, Gemini, Claude
+* [Open AI ChatGPT](https://openai.com/). [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) is a large language model chatbot created by OpenAI that can engage in human-like conversations and generate text based on various prompts.  
+
+* [Gemini](https://gemini.google.com/app). [Google Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)) is a large language model (LLM) and multimodal AI assistant that can be accessed through a chatbot interface.  
+Claude
 * AI Verde local models
 
 ### AI research support tools
