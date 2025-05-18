@@ -63,9 +63,7 @@ mindmap
 
 ***
 
-## AI toolbox
-
-####  Generating ideas
+###  Generating ideas
 
 * [Open AI ChatGPT](https://openai.com/). [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) is a large language model chatbot created by OpenAI that can engage in human-like conversations and generate text based on various prompts. It powers [Microsoft Copilot](https://copilot.microsoft.com/). 
 * [Gemini](https://gemini.google.com/app). [Google Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)) is a large language model (LLM) and multimodal AI assistant that can be accessed through a chatbot interface. 
@@ -78,38 +76,44 @@ mindmap
 
 * [Connected Papers](https://www.connectedpapers.com/). [Connected papers](https://libguides.library.arizona.edu/ai-researchers/connectedpapers), a web-based AI tool that helps researchers explore and discover academic papers in their field of interest. 
 * [Elicit](https://elicit.com/). [Elicit AI](https://libguides.library.arizona.edu/ai-researchers/elicit) is a free tool developed by Ought that helps researchers with various aspects of the research process, particularly literature reviews. 
-*  [SciSpace](https://scispace.com/). [SciSpace](https://libguides.library.arizona.edu/ai-researchers/scispace) is an AI-powered research platform designed to help academics efficiently navigate scholarly literature. 
+* [Perplexity](https://www.perplexity.ai/). [Perplexity AI](https://en.wikipedia.org/wiki/Perplexity_AI) is an artificial intelligence-powered search engine that aims to provide users with comprehensive and accurate answers to their questions. It
+* [Research Rabbit](https://researchrabbitapp.com/). [ResearchRabbit](https://www.jcu.edu.au/__data/assets/pdf_file/0008/1958831/Research-Rabbit-Overview.pdf) is a free, AI-powered online platform that helps researchers map and explore the literature in their field. 
+* [SciSpace](https://scispace.com/). [SciSpace](https://libguides.library.arizona.edu/ai-researchers/scispace) is an AI-powered research platform designed to help academics efficiently navigate scholarly literature. 
 * [Scite](https://scite.ai/). [Scite](https://libguides.library.arizona.edu/ai-researchers/scite) is an AI-powered research platform that helps users understand and evaluate research articles by providing context and classification for citations.  
-* [Research Rabbit]().
-*  PDF.ai
-
 
 ### Code development
+
 * [Visual Studio Code (VS Code)](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Visual-Studio-Code). [Visual Studio Code](https://en.wikipedia.org/wiki/Visual_Studio_Code) is a free, cross-platform code editor developed by Microsoft. 
 * [Jupyter Notebooks](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Jupyter-Notebooks). A [Jupyter Notebook](https://en.wikipedia.org/wiki/Project_Jupyter) is a web-based interactive computing environment that allows users to create and share documents containing live code, equations, visualizations, and narrative text. 
 
 
 ### Data analysis platforms
+
 * [KNIME](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/KNIME). [KNIME (Konstanz Information Miner)](https://en.wikipedia.org/wiki/KNIME) is a free and open-source data analytics platform that allows users to build data science workflows without extensive coding skills.
 * [OpenRefine](https://openrefine.org/). [OpenRefine](https://en.wikipedia.org/wiki/OpenRefine) is a free, open-source software tool that cleans, transforms, and enriches data, especially when dealing with messy or incomplete datasets.
 * [Orange Data Mining](https://orangedatamining.com/). [Orange](https://en.wikipedia.org/wiki/Orange_(software)) is a visual programming toolkit that facilitates data visualization, machine learning, and data analysis. 
 
 ### Machine Learning / Deep Learning
+
 * [Scikit-Learn](https://scikit-learn.org/stable/). [Scikit-learn](https://en.wikipedia.org/wiki/Scikit-learn) is a free and open-source machine learning library for the [Python](https://en.wikipedia.org/wiki/Python_(programming_language) programming language.
 * [PyTorch](https://pytorch.org/). [PyTorch](https://en.wikipedia.org/wiki/PyTorch) is an open-source machine learning framework based on the Torch library, primarily developed by Meta AI. It is used for applications such as computer vision and natural language processing. 
 * [Tensorflow](https://www.tensorflow.org/). [TensorFlow](https://en.wikipedia.org/wiki/TensorFlow) is a software library for machine learning and artificial intelligence. It can be used across a range of tasks, but is used mainly for training and inference of neural networks. It is one of the most popular deep learning frameworks, alongside others such as PyTorch.
 
 ### NLP
+
 * [spaCy](https://spacy.io/). [spaCy](https://en.wikipedia.org/wiki/SpaCy) is a free, open-source library for advanced Natural Language Processing (NLP) in [Python](https://en.wikipedia.org/wiki/Python_(programming_language)).
 * [NLTK](https://www.nltk.org/). [NLTK (Natural Language Toolkit)](https://en.wikipedia.org/wiki/Natural_Language_Toolkit) is a leading [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) library for working with human language data. 
 
 ### Geospatial applications
+
 * [QGIS](https://qgis.org/). [QGIS (formerly Quantum GIS)](https://en.wikipedia.org/wiki/QGIS) is a free and open-source Geographic Information System (GIS) software that allows users to create, analyze, and manage spatial data.
 
 ### Databases
+
 * [DuckDB](https://duckdb.org/). [DuckDB](https://en.wikipedia.org/wiki/DuckDB) is a high-performance, embedded, in-process, [OLAP (Online Analytical Processing)](https://en.wikipedia.org/wiki/Online_analytical_processing) relational database management system ([RDBMS](https://en.wikipedia.org/wiki/Relational_database#RDBMS)) that is designed for data analysis.
 
 ### Data Visualization
+
 * [Data-to-Viz.com](https://www.data-to-viz.com/). From Data to Viz leads you to the most appropriate graph for your data. It links to the code to build it and lists common caveats you should avoid.
 * [Exploratory](https://exploratory.io/). Exploratory’s Simple UI experience makes it possible for anyone to use Data Science to explore data quickly, discover deeper insights, and communicate effectively.
 * [Tableau](https://www.tableau.com/). [Tableau](https://en.wikipedia.org/wiki/Tableau_Software) is a visual analytics platform and business intelligence (BI) software that helps users visualize, analyze, and share data.
@@ -127,13 +131,11 @@ mindmap
 * [A synthetic healthcare dataset](https://github.com/imranbdcse/healthcaredatasets)
 
 
-Notebooks with exercise examples
-
 ***
 
 Created: 04/29/2025 (C. Lizárraga)
 
-Updated: 05/12/2025 (C. Lizárraga)
+Updated: 05/17/2025 (C. Lizárraga)
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
