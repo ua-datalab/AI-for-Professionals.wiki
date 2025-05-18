@@ -43,10 +43,10 @@ mindmap
       Open Source LLMs
          UArizona AI Verde
       Gemini
+      Google Notebook
       Perplexity AI
     id(**Collaborative Research <br/> #38; Information Gathering**)
       Elicit
-      Google Notebook
       Research Rabbit
       SciSpace
       Scite
@@ -65,7 +65,8 @@ mindmap
 
 ## AI toolbox
 
-### Generative AI models
+####  Generating ideas
+
 * [Open AI ChatGPT](https://openai.com/). [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) is a large language model chatbot created by OpenAI that can engage in human-like conversations and generate text based on various prompts. It powers [Microsoft Copilot](https://copilot.microsoft.com/). 
 * [Gemini](https://gemini.google.com/app). [Google Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)) is a large language model (LLM) and multimodal AI assistant that can be accessed through a chatbot interface. 
 * [Google NotebookLM](https://tyson-swetnam.github.io/intro-gpt/notebooklm/). [NotebookLM](https://en.wikipedia.org/wiki/NotebookLM)  (Google NotebookLM) is a research and note-taking online tool developed by [Google Labs](https://en.wikipedia.org/wiki/Google_Labs) that uses artificial intelligence (AI), specifically [Google Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)), to assist users in interacting with their documents.
@@ -73,7 +74,7 @@ mindmap
 * [U of Arizona AI Verde](https://chat.cyverse.ai/home). Local LLMs. 
 * [Chatbox](https://chatboxai.app/en). Chatbox software is a user interface, typically a pop-up window or widget on a website or application, that facilitates communication between a user and either a live agent (human) or a chatbot (AI-powered). Requires an API. 
 
-### AI research support tools
+### Collaborative Research & Information Gathering
 
 * [Connected Papers](https://www.connectedpapers.com/). [Connected papers](https://libguides.library.arizona.edu/ai-researchers/connectedpapers), a web-based AI tool that helps researchers explore and discover academic papers in their field of interest. 
 * [Elicit](https://elicit.com/). [Elicit AI](https://libguides.library.arizona.edu/ai-researchers/elicit) is a free tool developed by Ought that helps researchers with various aspects of the research process, particularly literature reviews. 
