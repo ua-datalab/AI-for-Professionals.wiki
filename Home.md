@@ -81,6 +81,8 @@ mindmap
 * [U of Arizona AI Verde](https://chat.cyverse.ai/home). Local LLMs. 
 * [Chatbox](https://chatboxai.app/en). Chatbox software is a user interface, typically a pop-up window or widget on a website or application, that facilitates communication between a user and either a live agent (human) or a chatbot (AI-powered). Requires an API. 
 
+**General Reference**: [**Generative AI & Prompt Engineering**](https://tyson-swetnam.github.io/intro-gpt/)
+
 ***
 
 ## Specific applications
