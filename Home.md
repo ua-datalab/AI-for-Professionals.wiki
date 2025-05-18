@@ -63,7 +63,25 @@ mindmap
 
 ***
 
-## AI toolbox for participants
+## AI toolbox
+
+### Generative AI models
+* [Open AI ChatGPT](https://openai.com/). [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) is a large language model chatbot created by OpenAI that can engage in human-like conversations and generate text based on various prompts. It powers [Microsoft Copilot](https://copilot.microsoft.com/). 
+* [Gemini](https://gemini.google.com/app). [Google Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)) is a large language model (LLM) and multimodal AI assistant that can be accessed through a chatbot interface. 
+* [Google NotebookLM](https://tyson-swetnam.github.io/intro-gpt/notebooklm/). [NotebookLM](https://en.wikipedia.org/wiki/NotebookLM)  (Google NotebookLM) is a research and note-taking online tool developed by [Google Labs](https://en.wikipedia.org/wiki/Google_Labs) that uses artificial intelligence (AI), specifically [Google Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)), to assist users in interacting with their documents.
+* [Claude](https://claude.ai/). [Claude AI](https://en.wikipedia.org/wiki/Claude_(language_model)) is a large language model (LLM) and AI chatbot developed by Anthropic that excels at natural language processing (NLP). 
+* [U of Arizona AI Verde](https://chat.cyverse.ai/home). Local LLMs. 
+* [Chatbox](https://chatboxai.app/en). Chatbox software is a user interface, typically a pop-up window or widget on a website or application, that facilitates communication between a user and either a live agent (human) or a chatbot (AI-powered). Requires an API. 
+
+### AI research support tools
+
+* [Connected Papers](https://www.connectedpapers.com/). [Connected papers](https://libguides.library.arizona.edu/ai-researchers/connectedpapers), a web-based AI tool that helps researchers explore and discover academic papers in their field of interest. 
+* [Elicit](https://elicit.com/). [Elicit AI](https://libguides.library.arizona.edu/ai-researchers/elicit) is a free tool developed by Ought that helps researchers with various aspects of the research process, particularly literature reviews. 
+*  [SciSpace](https://scispace.com/). [SciSpace](https://libguides.library.arizona.edu/ai-researchers/scispace) is an AI-powered research platform designed to help academics efficiently navigate scholarly literature. 
+* [Scite](https://scite.ai/). [Scite](https://libguides.library.arizona.edu/ai-researchers/scite) is an AI-powered research platform that helps users understand and evaluate research articles by providing context and classification for citations.  
+* [Research Rabbit]().
+*  PDF.ai
+
 
 ### Code development
 * [Visual Studio Code (VS Code)](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Visual-Studio-Code). [Visual Studio Code](https://en.wikipedia.org/wiki/Visual_Studio_Code) is a free, cross-platform code editor developed by Microsoft. 
@@ -101,22 +119,6 @@ mindmap
 * [Streamlit](https://streamlit.io/). [Streamlit](https://docs.streamlit.io/) is an open-source Python library that makes it easy to build and share interactive, data-rich web apps. 
 * [Gradio](https://www.gradio.app/). [Gradio](https://www.gradio.app/guides/quickstart) is a Python library that simplifies building interactive web applications, particularly for machine learning demos and applications. 
 
-### Generative AI models
-* [Open AI ChatGPT](https://openai.com/). [ChatGPT](https://en.wikipedia.org/wiki/ChatGPT) is a large language model chatbot created by OpenAI that can engage in human-like conversations and generate text based on various prompts. It is inside [Microsoft Copilot](https://copilot.microsoft.com/)
-* [Gemini](https://gemini.google.com/app). [Google Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)) is a large language model (LLM) and multimodal AI assistant that can be accessed through a chatbot interface. 
-* [Google NotebookLM](https://tyson-swetnam.github.io/intro-gpt/notebooklm/). [NotebookLM](https://en.wikipedia.org/wiki/NotebookLM)  (Google NotebookLM) is a research and note-taking online tool developed by [Google Labs](https://en.wikipedia.org/wiki/Google_Labs) that uses artificial intelligence (AI), specifically [Google Gemini](https://en.wikipedia.org/wiki/Gemini_(chatbot)), to assist users in interacting with their documents.
-* [Claude](https://claude.ai/). [Claude AI](https://en.wikipedia.org/wiki/Claude_(language_model)) is a large language model (LLM) and AI chatbot developed by Anthropic that excels at natural language processing (NLP). 
-* [U of Arizona AI Verde](https://chat.cyverse.ai/home). Local LLMs. 
-* [Chatbox](https://chatboxai.app/en). Chatbox software is a user interface, typically a pop-up window or widget on a website or application, that facilitates communication between a user and either a live agent (human) or a chatbot (AI-powered). Requires an API. 
-
-### AI research support tools
-
-* [Connected Papers](https://www.connectedpapers.com/). [Connected papers](https://libguides.library.arizona.edu/ai-researchers/connectedpapers), a web-based AI tool that helps researchers explore and discover academic papers in their field of interest. 
-* [Elicit](https://elicit.com/). [Elicit AI](https://libguides.library.arizona.edu/ai-researchers/elicit) is a free tool developed by Ought that helps researchers with various aspects of the research process, particularly literature reviews. 
-*  [SciSpace](https://scispace.com/). [SciSpace](https://libguides.library.arizona.edu/ai-researchers/scispace) is an AI-powered research platform designed to help academics efficiently navigate scholarly literature. 
-* [Scite](https://scite.ai/). [Scite](https://libguides.library.arizona.edu/ai-researchers/scite) is an AI-powered research platform that helps users understand and evaluate research articles by providing context and classification for citations.  
-* [Research Rabbit]().
-*  PDF.ai
 
 ### Datasets
 * [Global.health](https://global.health/)
