@@ -124,8 +124,11 @@ mindmap
 * [Shiny](https://shiny.posit.co/). A [Shiny app](https://en.wikipedia.org/wiki/Shiny_(web_framework)) is an interactive web application built using the [Shiny framework](https://shiny.posit.co/r/getstarted/), which is part of the R programming language. 
 * [plotly](https://dash.plotly.com/). [Plotly](https://en.wikipedia.org/wiki/Plotly) provides online graphing, analytics, and statistics tools for individuals and collaboration, as well as scientific graphing libraries for [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), [R](https://en.wikipedia.org/wiki/R_(programming_language)), [MATLAB](https://en.wikipedia.org/wiki/MATLAB), [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)), and others.
 * [Google Looker Studio](https://lookerstudio.google.com/navigation/reporting). [Looker Studio](https://en.wikipedia.org/wiki/Looker_Studio) is a free, web-based data visualization and reporting tool from Google [Cloud](https://cloud.google.com/looker/docs/studio) that allows users to create interactive dashboards and reports from various data sources.
-* [Streamlit](https://streamlit.io/). [Streamlit](https://docs.streamlit.io/) is an open-source Python library that makes it easy to build and share interactive, data-rich web apps. 
+
+#### Web development oriented
+
 * [Gradio](https://www.gradio.app/). [Gradio](https://www.gradio.app/guides/quickstart) is a Python library that simplifies building interactive web applications, particularly for machine learning demos and applications. 
+* [Streamlit](https://streamlit.io/). [Streamlit](https://docs.streamlit.io/) is an open-source Python library that makes it easy to build and share interactive, data-rich web apps. 
 
 ### Geospatial applications
 
@@ -137,7 +140,7 @@ mindmap
 * [PyTorch](https://pytorch.org/). [PyTorch](https://en.wikipedia.org/wiki/PyTorch) is an open-source machine learning framework based on the Torch library, primarily developed by Meta AI. It is used for applications such as computer vision and natural language processing. 
 * [Tensorflow](https://www.tensorflow.org/). [TensorFlow](https://en.wikipedia.org/wiki/TensorFlow) is a software library for machine learning and artificial intelligence. It can be used across a range of tasks, but is used mainly for training and inference of neural networks. It is one of the most popular deep learning frameworks, alongside others such as PyTorch.
 
-### NLP
+### Natural Language Processing
 
 * [spaCy](https://spacy.io/). [spaCy](https://en.wikipedia.org/wiki/SpaCy) is a free, open-source library for advanced Natural Language Processing (NLP) in [Python](https://en.wikipedia.org/wiki/Python_(programming_language)).
 * [NLTK](https://www.nltk.org/). [NLTK (Natural Language Toolkit)](https://en.wikipedia.org/wiki/Natural_Language_Toolkit) is a leading [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) library for working with human language data. 
