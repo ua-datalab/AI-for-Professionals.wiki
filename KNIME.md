@@ -35,7 +35,7 @@ KNIME boasts a large and active community that shares workflows, examples, and k
 KNIME is free to use and open-source, encouraging collaboration and community development. 
 
 
-* **Basic How It Works**
+**Basic How It Works**
 
 * **Build flows by connecting processing nodes on a canvas**, each representing a data operation (input, filter, clean, analyze, export).
 * **Easily preview intermediate data results** at every step.
