@@ -10,34 +10,34 @@
 
 ### OpenRefine: Guide 
 
-**1. Key Features and Capabilities**
+**Key Features and Capabilities**
 - Clean and transform messy data (detect duplicates, split/join cells, fix errors)
 - Explore large datasets interactively without programming
 - Reconcile data (link records to standardized values, e.g., linking hospital names to master lists)
 - Import/export data in multiple formats: CSV, Excel, TSV, Google Sheets, JSON, etc.
 - Track every step with a history of transformations, enabling easy undo/redo
 
-**2. How It Basically Works**
+**How It Basically Works**
 - Load your dataset (CSV, Excel, etc.) into OpenRefine
 - Preview and examine data in a table view
 - Apply transformations using browser-based tools or simple expressions (no coding required)
 - Filter, facet, and cluster data to find and fix inconsistencies
 - Export the cleaned dataset for further analysis or sharing
 
-**3. Five Potential Use Cases**
+**Five Potential Use Cases**
 - Clean and standardize patient names, addresses, or diagnoses in survey or registry data
 - Normalizing healthcare survey data for consistent analysis
 - Remove duplicates and merge records in vaccination or appointment logs
 - Auditing and correcting medication lists for inventory management
 - Map free-text disease names to standardized codes (ICD-10, SNOMED, etc.)
 
-**4. Benefits of Using OpenRefine**
+**Benefits of Using OpenRefine**
 - Saves time on manual data cleaning, improving data reliability
 - Reduces data entry errors, supporting better public health decisions
 - No installation required (can be run locally in a browser); free and open-source
 - Empowers staff without coding experience to handle complex data tasks
 
-**5. Tutorial References and Further Readings**
+**References and Further Readings**
 
 - [OpenRefine Download](https://openrefine.org/download.html)
 - [OpenRefine GitHub](https://github.com/OpenRefine/OpenRefine)
