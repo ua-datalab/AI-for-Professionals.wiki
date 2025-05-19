@@ -67,7 +67,8 @@ In summary, [**KNIME**](https://www.knime.com/knime-analytics-platform) is a ver
 
 **References and Further Readings**
 
-* Official website and documentation](https://docs.knime.com/)
+* [Official website](https://www.knime.com/)
+* [KNIME Documentation](https://docs.knime.com/)
 * Beginner’s Guide (eBook): [KNIME Beginner’s Luck](https://www.knime.com/knimepress/beginners-luck)
 * Free online courses: [KNIME Learning Center](https://www.knime.com/learning)
 * Community forum for Q&A: [KNIME Forum](https://forum.knime.com/)
