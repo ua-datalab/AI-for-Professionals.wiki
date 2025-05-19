@@ -22,32 +22,57 @@ You can easily share your notebooks with others using email, cloud storage, or v
 * **[Reproducibility](https://en.wikipedia.org/wiki/Reproducibility):**
 The combination of code, data, and outputs in a single document makes it easy to reproduce your work and share it with others. 
 
-**How it Works:**
-Jupyter Notebooks use a client-server architecture where a browser-based interface connects to a kernel that executes the code.
-The kernel is responsible for executing the code and returning the results to the notebook. 
+**How it Basically Works:**
 
-In essence, Jupyter Notebooks are a powerful tool for:
-* **Data Science and Analytics:** Exploring, visualizing, and analyzing data.
-* **Code Documentation:** Explaining the logic and intent behind your code.
-* **Education and Learning:** Teaching and demonstrating programming concepts.
-* **Collaboration:** Sharing your work with others in a clear and organized ways.
+* Launch Jupyter Notebook from your computer or a cloud platform (e.g., Anaconda, Google Colab).
+* Create a new notebook: write and run code in “cells”, interspersed with explanatory text or equations.
+* Instantly visualize the results within the document.
+* Notebooks can be saved, exported (PDF, HTML), or shared with colleagues.
 
-## Jupyter Notebook Pointers
+**Five Potential Use Cases**
 
-* [Jupyter Project Website](https://jupyter.org/)
-* [Jupyter Documentation](https://docs.jupyter.org/en/latest/)
+* Cleaning and analyzing public survey data or government datasets.
+* Developing and sharing reproducible data analyses or reports.
+* Creating training materials or tutorials for non-technical staff.
+* Rapid prototyping of policy simulations or evidence-based models.
+* Collaborative research or report writing integrating data, narrative, and visuals.
 
-## Running Jupyter Notebooks
+**Benefits of Using Jupyter Notebooks**
+
+- Makes data workflows transparent and easy to follow, enhancing trust and accountability.
+- Streamlines collaboration between analysts, programmers, and policy makers.
+- Free and open-source, with a large community and extensive support.
+- Lowers the barrier for documentation and code sharing—ideal for public transparency and reproducibility.
+- Integrates with many data visualization and machine learning tools, supporting modern evidence-based practice.
+
+**Running Jupyter Notebooks**
 
 To use Jupyter Notebooks, you have two options:
 
 * Online tools: [Google Colab](https://colab.research.google.com/)
-* Local install: [Marimo](https://github.com/marimo-team/marimo); [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main)
+* Local install: [Miniconda](https://www.anaconda.com/docs/getting-started/miniconda/main), or [Marimo](https://github.com/marimo-team/marimo)  
+
+**References and Further Readings**
+
+* [Official project site](https://jupyter.org/)
+* [Jupyter Documentation](https://docs.jupyter.org/en/latest/)
+* [Beginner’s tutorial from Project Jupyte(https://jupyter-notebook.readthedocs.io/en/stable/notebook.html)
+* Free interactive course: [Google’s Introduction to Colab Notebooks](https://colab.research.google.com/notebooks/intro.ipynb)
+
+
 
 
 ***
 
 Created: 04/29/2025 (C. Lizárraga)
 
-Updated: 04/29/2025 (C. Lizárraga)
+Updated: 05/18/2025 (C. Lizárraga)
+
+[DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
+University of Arizona. 
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
 
