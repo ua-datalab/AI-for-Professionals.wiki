@@ -28,6 +28,14 @@ KNIME boasts a large and active community that shares workflows, examples, and k
 * **Open Source and Free:**
 KNIME is free to use and open-source, encouraging collaboration and community development. 
 
+
+* **Basic How It Works**
+
+* **Build flows by connecting processing nodes on a canvas**, each representing a data operation (input, filter, clean, analyze, export).
+* **Easily preview intermediate data results** at every step.
+* **Nodes are configurable and reusable**, letting users automate repetitive processes and standardize reporting.
+* **Workflows can be saved**, shared, and executed automatically.
+
 **Use Cases:**
 
 * **Data Preparation and ETL:**
@@ -51,11 +59,20 @@ KNIME is free and open-source, reducing the cost of data science tools and infra
 
 In summary, [**KNIME**](https://www.knime.com/knime-analytics-platform) is a versatile and powerful platform for data science and analytics, offering a low-code/no-code approach, a flexible and extensible environment, and a strong community.
 
+**References and Further Readings**
+
+* Official website and documentation](https://docs.knime.com/)
+* Beginner’s Guide (eBook): [KNIME Beginner’s Luck](https://www.knime.com/knimepress/beginners-luck)
+* Free online courses: [KNIME Learning Center](https://www.knime.com/learning)
+* Community forum for Q&A: [KNIME Forum](https://forum.knime.com/)
+* [KNIME Blog](https://www.knime.com/blog)
+
+
 ***
 
 Created: 04/29/2025 (C. Lizárraga)
 
-Updated: 04/29/2025 (C. Lizárraga)
+Updated: 05/18/2025 (C. Lizárraga)
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
