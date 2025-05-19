@@ -1,9 +1,14 @@
 # Jupyter Notebooks
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Jupyter_logo.svg/207px-Jupyter_logo.svg.png" width=250>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Jupyter_logo.svg/207px-Jupyter_logo.svg.png" width=200>
 
 [Jupyter Notebooks](https://en.wikipedia.org/wiki/Project_Jupyter) are [interactive web applications](https://en.wikipedia.org/wiki/Web_application) that allow you to create and share documents containing live code, text, visualizations, and other computational outputs. They are a popular tool for data science, programming, and data exploration due to their ability to combine code, documentation, and visualizations in a single, easily shareable format. 
 
+<img src="https://github.com/ua-datalab/AI-for-Professionals/blob/main/images/JupyterLabExample.png?raw=true" width=1000>
+
+***
+
+## Jupyter Notebooks: Guide
 **Key Features and Benefits:**
 
 * **[Interactive Computing](https://en.wikipedia.org/wiki/Interactive_computing):**
