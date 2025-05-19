@@ -7,6 +7,12 @@
 
 [KNIME](https://www.knime.com/) supports a wide range of data science techniques, including [data preparation](https://en.wikipedia.org/wiki/Data_preparation), [machine learning](https://en.wikipedia.org/wiki/Machine_learning), and [predictive analytics](https://en.wikipedia.org/wiki/Predictive_analytics), and integrates with popular programming languages like [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) and [R](https://en.wikipedia.org/wiki/R_(programming_language)). 
 
+<img src="https://github.com/ua-datalab/AI-for-Professionals/blob/main/images/KNIME_Example.png?raw=true" width=900>
+
+***
+
+## KNIME: Guide
+
 Here's a more detailed breakdown:
 
 **Key Features and Capabilities:**
