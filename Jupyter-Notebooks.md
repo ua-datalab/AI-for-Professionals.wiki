@@ -56,8 +56,8 @@ To use Jupyter Notebooks, you have two options:
 
 * [Official project site](https://jupyter.org/)
 * [Jupyter Documentation](https://docs.jupyter.org/en/latest/)
-* [Beginner’s tutorial from Project Jupyte(https://jupyter-notebook.readthedocs.io/en/stable/notebook.html)
-* Free interactive course: [Google’s Introduction to Colab Notebooks](https://colab.research.google.com/notebooks/intro.ipynb)
+* [Beginner’s tutorial from Project Jupyter](https://jupyter-notebook.readthedocs.io/en/stable/notebook.html)
+* [Google’s Introduction to Colab Notebooks](https://colab.research.google.com/notebooks/intro.ipynb)
 
 
 
