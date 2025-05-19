@@ -47,6 +47,61 @@
 - [Data Wrangling Made Easy: An Introduction to OpenRefine (video)](https://youtu.be/NzEWc9OydP8?si=8iWWl6Ut4AFXT9Zv)
 
 
+<details open>
+  <summary><b>6. Example:  General Refine Expression Language (GREL)</b></summary>
+
+The Mass Cell Processor (MCP) is a feature in OpenRefine that allows you to perform operations on multiple cells at once. Here's a guide on how to use it.
+  
+The MCP feature in OpenRefine lets you apply transformations across multiple cells by writing expressions using the [General Refine Expression Language (GREL)](https://openrefine.org/docs/manual/grel), Python, or other languages.
+
+Here's a step-by-step example:
+
+1. **Open your project** in OpenRefine with your dataset loaded
+1. **Select the column** you want to transform by clicking on the column header
+1. **Click the dropdown arrow** and select "Edit cells" > "Transform..."
+1. **Write your expression** in the expression editor
+
+For example, if you want to convert all text in a column to uppercase:
+```
+value.toUppercase()
+```
+The preview will show how your data will be transformed. When satisfied, click "OK" to apply the transformation to all cells in that column.
+
+**Advanced MCP Examples**
+
+**Example 1: Trimming whitespace and standardizing case**
+```
+value.trim().toLowerCase()
+```
+**Example 2: Extracting part of a string (first 5 characters)**
+```
+value.substring(0, 5)
+```
+**Example 3: Replacing text**
+```
+value.replace("old text", "new text")
+```
+**Example 4: Converting date formats**
+```
+value.toDate("MM/dd/yyyy").toString("yyyy-MM-dd")
+```
+**Example 5: Using regular expressions**
+```
+value.match(/\d{3}-\d{3}-\d{4}/)
+```
+
+**Common MCP Functions**
+
+* `value.trim()` - Remove leading and trailing whitespace
+* `value.replace(s1, s2)` - Replace s1 with s2
+* `value.contains(s)` - Check if value contains s
+* `value.split(sep)` - Split string into array
+* `value.substring(start, length)` - Extract substring
+* `value.toNumber()` - Convert to number
+* `value.toString()` - Convert to string
+
+</details>
+
 ***
 
 Created: 05/13/2025 (C. Lizárraga)
