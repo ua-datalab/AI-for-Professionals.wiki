@@ -48,7 +48,7 @@
 
 
 <details open>
-  <summary><b>6. Example:  General Refine Expression Language (GREL)</b></summary>
+  <summary><b>Example:  General Refine Expression Language (GREL)</b></summary>
 
 The Mass Cell Processor (MCP) is a feature in OpenRefine that allows you to perform operations on multiple cells at once. Here's a guide on how to use it.
   
