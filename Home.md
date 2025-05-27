@@ -1,4 +1,4 @@
-# AI Toolkit!
+# AI & Data in Public Health: A Non-Coder's Toolkit!
 
 <!--
 <img src="https://github.com/ua-datalab/AI-for-Public-Health-Professionals/blob/main/images/Firefly_Healthcare1%20.jpg?raw=true" width=640>
@@ -60,8 +60,160 @@ mindmap
       Miro
       MindMeister
 ```
+***
+
+## Data-Driven Decisions, Healthier Communities: Your Non-Coding Journey into Public Health AI.
+
+### What You'll Discover:
+* Understand fundamental data concepts without the jargon.
+* Explore free, user-friendly AI and data tools.
+* Apply these concepts to real-world public health challenges through hands-on activities.
+* Navigate the ethical landscape of AI in healthcare.
+
+### How to Use This Site: Guide on navigating modules, completing activities, and using resources.
+
+**"Start Your Journey Here"**  Button: Links to Learning Objectives or Session Overview.
 
 ***
+
+### Learning Objectives
+
+_Upon completion of this session and engagement with this resource, you will be able to:_
+* Define fundamental data concepts (e.g., dataset, variable, data types, big data) in the context of public health.
+* Identify key sources of public health data and recognize indicators of data quality.
+* Explain the basic principles of data visualization and its importance in communicating public health information.
+* Describe the core concepts of Artificial Intelligence (AI), Machine Learning (ML), and Large Language Models (LLMs) without technical jargon.
+* Utilize prompt engineering techniques to effectively interact with LLMs (like ChatGPT/Gemini) for tasks relevant to public health.
+* Recognize common open-source software and AI tools accessible to non-coders for basic data exploration and AI interaction.
+* Discuss ethical considerations and potential biases associated with using data and AI in public health.
+* Apply these concepts through practical, non-coding exercises simulating real-world public health scenarios.
+
+***
+
+### Overview: Decoding Data & AI for Better Public Health
+
+* The **"Why"**: Why data and AI are no longer just for tech experts but essential for all healthcare professionals.
+    * Example: How rapid data analysis helped track COVID-19 spread and inform public response.
+* **What We'll Cover (Linking to Key Topics):** A roadmap of the session, emphasizing the non-coding, practical approach.
+    * Understanding the Language of Data
+    * Finding and Trusting Your Data
+    * Making Data Speak: The Power of Visuals
+    * Demystifying AI and Your New AI Assistant (LLMs)
+    * Using Data and AI Responsibly
+* **Focus on Empowerment:** This session is designed to give you the confidence to engage with data and AI tools, improving your daily work and contributions to public health.
+
+***
+
+### Open-Source Software & AI Tools (Non-Coder's Gateway)
+
+**Introduction:** You don't need a PhD in computer science or a big budget to start using powerful tools!
+
+#### A. Large Language Models (LLMs) & Conversational AI:
+* **Tool 1: ChatGPT (OpenAI) / Gemini (Google)**
+   * **Main Features:** Natural language understanding and generation, summarization, brainstorming, drafting text, answering questions.
+   * **Practical Healthcare Applications:**
+        * Drafting patient education materials (e.g., "Explain type 2 diabetes in simple terms for a brochure").
+        * Summarizing research papers or public health reports for quick insights.
+        * Brainstorming public health campaign slogans or outreach strategies.
+        * Generating FAQs for common health concerns.
+   * **Prompt Engineering Focus:**
+        * **Concept:** How to ask the right questions to get the best results. Explain "Role, Task, Format, Constraints."
+        * **Example:**
+            * _Weak Prompt:_ "Tell me about vaccination."
+            * _Strong Prompt:_ "Act as a public health advisor. Create a list of 5 key benefits of childhood vaccination for parents of newborns, written in clear, empathetic language, suitable for a pamphlet. Each benefit should be one sentence."
+* **Tool 2: Perplexity AI**
+    * **Main Features:** Conversational search engine that provides answers with cited sources. Excellent for research and fact-finding.
+    * **Practical Healthcare Applications:**
+        * Quickly finding evidence-based information on specific health conditions or interventions.
+        * Identifying recent research papers on a public health topic.
+        * Checking the source of health claims.
+
+#### B. Data Collection & Surveys:
+
+* **Tool: [Google Forms](https://docs.google.com/forms/) / [Microsoft Forms](https://forms.office.com/)**
+    * **Main Features:** Easy-to-create surveys, quizzes, and feedback forms. Collects responses in a spreadsheet.
+    * **Practical Healthcare Applications:** Community health needs assessments, patient satisfaction surveys, collecting sign-ups for health workshops, post-event feedback.
+* **Tool: [KoboToolbox](https://www.kobotoolbox.org/)**
+    * **Main Features:** Free, open-source suite for field data collection, often used in humanitarian and development contexts. Works offline.
+    * **Practical Healthcare Applications:** Epidemiological surveys in remote areas, health facility assessments, monitoring public health interventions.
+
+#### C. Basic Data Handling & Visualization (Spreadsheet Software):
+
+* **Tool: [Google Sheets](https://docs.google.com/spreadsheets/) / [Microsoft Excel (Online/Free versions)](https://www.microsoft.com/en-us/microsoft-365/excel)**
+    * **Main Features:** Organizing data in tables, basic calculations (sum, average), creating simple charts (bar, pie, line).
+    * **Practical Healthcare Applications:** Tracking patient appointments, managing small project budgets, creating simple dashboards for clinic metrics, and visualizing immunization rates over time.
+* **Tool: [Flourish](https://flourish.studio/) / [Datawrapper](https://www.datawrapper.de/)**
+    * **Main Features:** Web-based tools for creating interactive and embeddable charts, maps, and tables with no coding. Generous free tiers.
+    * **Practical Healthcare Applications:** Creating compelling visuals for public health reports, presentations, or websites (e.g., mapping disease prevalence, showing trends in health behaviors).
+
+***
+
+### Key Topics & Experiential Learning Use Cases
+
+(Each topic below is a "Module" on the website)
+
+#### Module 1: What is Data, Really? (Data Literacy Basics)
+
+* **Content:** Defining data, datasets, variables, data types (quantitative vs. qualitative). Importance of context. What is "Big Data" in simple terms?
+* **Experiential Learning Use Cases (Non-Coding):**
+    1. **Scenario Analysis:** Given a brief public health scenario (e.g., a local flu outbreak), identify 5 types of data that would be useful to collect (e.g., number of cases, age of patients, vaccination status, onset date, symptoms). Classify each as quantitative or qualitative.
+    2. **"Spot the Data":** Look at a simplified public health infographic (provided). Identify 3 key data points and what they represent.
+    3. **Data Scavenger Hunt:** Find a public health statistic from a reputable source (e.g., WHO, CDC website). Describe what it measures and its unit of measurement.
+    4. **Dataset Exploration (Conceptual):** Review a very small, clean sample dataset (e.g., 10 rows, 5 columns in a table about patient demographics and a health outcome). Identify the variables and their likely data types.
+
+#### Module 2: Finding Good Data (Data Sources & Quality)
+
+* **Content:** Common public health data sources (surveys, surveillance systems, electronic health records, census data). Characteristics of good quality data (accuracy, completeness, timeliness, reliability, relevance).
+* **Experiential Learning Use Cases (Non-Coding):**
+    1. **Source Evaluation:** Given two fictional data sources for child malnutrition rates (one from a well-known NGO, one from an anonymous blog), discuss which is likely more reliable and why.
+    2. **"Is This Data Healthy?":** Review a small, sample dataset with obvious errors or missing values (e.g., age = 150, city missing for half the entries). Identify 3 quality issues.
+    3. **Survey Critique:** Review a short sample survey (provided) with leading questions or biased options. Identify 2-3 problematic questions and suggest improvements.
+    4. **Brainstorming Data Gaps:** For a specific public health goal (e.g., reducing smoking in teens), brainstorm what data is needed and where it might be found or how it could be collected ethically.
+
+
+#### Module 3: Making Data Speak (Introduction to Data Visualization)
+
+* **Content:** Why visualize data? Common chart types (bar, line, pie, map) and when to use them. Principles of clear and honest visualization (avoiding misleading charts).
+* **Experiential Learning Use Cases (Non-Coding):**
+    1. **Chart Match-Up:** Given 3 simple datasets (e.g., disease cases over time, comparison of risk factors by percentage, geographical distribution of clinics) and 3 charts types (line, pie, map), match the best chart to each dataset.
+    2. **"Bad Chart" Detective:** Analyze a misleading chart (provided) and explain why it's problematic (e.g., truncated y-axis, confusing colors).
+    3. **Sketch-a-Visual:** Given a public health message (e.g., "Cases of X disease have increased by 50% in the last year among young adults"), sketch a simple chart idea to communicate this effectively.
+    4. **Interactive Exploration:** Use a link to a pre-made interactive chart on Flourish or Datawrapper (e.g., showing global health indicators). Explore the chart and write down two insights you gained.
+
+#### Module 4: AI Unveiled: Your Smart Assistant (Intro to AI, ML, & LLMs)
+
+* **Content:** Simple definitions of AI, Machine Learning (learning from data), and Large Language Models (understanding and generating text). Focus on what LLMs can do for them.
+* **Experiential Learning Use Cases (Non-Coding):**
+    * **LLM Task Brainstorm:** List 3 routine tasks in your public health role (e.g., drafting emails, summarizing meeting notes, finding information) where an LLM like ChatGPT could assist.
+    * **Prompt Practice - Summarization:** Take a short paragraph from a public health news article (provided). Use ChatGPT/Gemini with the prompt: "Summarize this text in one sentence for a busy public health official." Compare the output to the original.
+    * **Prompt Practice - Idea Generation:** Use ChatGPT/Gemini with the prompt: "Act as a health communication specialist. Brainstorm 5 catchy slogans for a campaign encouraging handwashing in primary schools."
+    * **AI Output Critique:** Given a short AI-generated text about a health topic, identify one strength and one potential area for improvement or fact-checking. (e.g., Is it too generic? Does it cite sources? Is the tone appropriate?).
+    
+#### Module 5: Using Data & AI Wisely (Ethics, Bias, & Privacy)
+
+* **Content:** Importance of data privacy (anonymization, confidentiality). Potential for bias in data and AI algorithms. Fairness, accountability, and transparency in AI.
+* **Experiential Learning Use Cases (Non-Coding):**
+    1. **Case Study Discussion:** Read a short, fictional case study about an AI tool used for disease prediction that shows biased results against a certain demographic. Discuss 2-3 ethical concerns.
+    2. **Privacy Brainstorm:** A local clinic wants to share patient data for a research study on diabetes trends. What are 3 key privacy considerations or steps they must take before sharing? (e.g., de-identification, informed consent).
+    3. **Bias Identification:** "An AI model is trained primarily on health data from one ethnic group to predict heart disease risk." Discuss potential bias if this model is then applied to a diverse population.
+    4. **"Ethical AI" Checklist Creation:** Brainstorm a 3-5 point checklist of questions a public health professional should ask before adopting a new AI tool in their work (e.g., Where did the data come from? How is privacy protected? Has it been tested for fairness?).
+
+## References & Further Learning
+
+* Curated Readings:
+    * Links to WHO, CDC, NIH pages on data, health statistics, AI in health.
+    * "A Non-Statistician's Guide to Interpreting Data" (if a good one exists, or key principles).
+    * Introductory articles on AI ethics from reputable sources (e.g., Alan Turing Institute, AI Now Institute).
+    * Specific guides on using tools like Google Forms, Flourish (their own help sections).
+
+* Online Courses (Non-Coding Focus):
+    * Links to relevant free courses on platforms like Coursera (audit mode), edX, or specialized public health training sites (e.g., "Data Literacy for All," "AI For Everyone").
+
+* Glossary of Key Terms: Simple, clear definitions of terms used.
+
+***
+
+## Tools
 
 ### Collaborative Research & Information Gathering
 
@@ -153,7 +305,7 @@ mindmap
 
 Created: 04/29/2025 (C. Lizárraga)
 
-Updated: 05/17/2025 (C. Lizárraga)
+Updated: 05/27/2025 (C. Lizárraga)
 
 [DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
