@@ -273,12 +273,15 @@ _Upon completion of this session and engagement with this resource, you will be 
 ### Data Visualization
 
 * [Data-to-Viz.com](https://www.data-to-viz.com/). From Data to Viz leads you to the most appropriate graph for your data. It links to the code to build it and lists common caveats you should avoid.
+* [dataVoyager](https://vega.github.io/voyager/). [Data Voyager](https://data-voyager.gitbook.io/voyager) is a data visualization tool that helps users explore and analyze data by combining manual and automated chart specification techniques.
 * [Exploratory](https://exploratory.io/). Exploratory’s Simple UI experience makes it possible for anyone to use Data Science to explore data quickly, discover deeper insights, and communicate effectively.
+* [Google Looker Studio](https://lookerstudio.google.com/navigation/reporting). [Looker Studio](https://en.wikipedia.org/wiki/Looker_Studio) is a free, web-based data visualization and reporting tool from Google [Cloud](https://cloud.google.com/looker/docs/studio) that allows users to create interactive dashboards and reports from various data sources.
+* [RAWGraphs](https://www.rawgraphs.io/). [RAWGraphs](https://en.wikipedia.org/wiki/RAWGraphs) is a free, open-source web-based tool designed for creating data visualizations, particularly for designers and those who want to create custom visualizations without extensive coding. 
+* [ObservableHQ](https://observablehq.com/). [ObservableHQ](https://observablehq.com/documentation/) is a platform and ecosystem for building interactive web-based data visualizations and dashboards.  
 * [Tableau](https://www.tableau.com/). [Tableau](https://en.wikipedia.org/wiki/Tableau_Software) is a visual analytics platform and business intelligence (BI) software that helps users visualize, analyze, and share data.
 * [PowerBI](https://app.powerbi.com/). [Power BI](https://en.wikipedia.org/wiki/Microsoft_Power_BI) is a suite of business analytics services and software from Microsoft designed to help users visualize and analyze data to gain insights and make informed decisions.
 * [Shiny](https://shiny.posit.co/). A [Shiny app](https://en.wikipedia.org/wiki/Shiny_(web_framework)) is an interactive web application built using the [Shiny framework](https://shiny.posit.co/r/getstarted/), which is part of the R programming language. 
 * [plotly](https://dash.plotly.com/). [Plotly](https://en.wikipedia.org/wiki/Plotly) provides online graphing, analytics, and statistics tools for individuals and collaboration, as well as scientific graphing libraries for [Python](https://en.wikipedia.org/wiki/Python_(programming_language)), [R](https://en.wikipedia.org/wiki/R_(programming_language)), [MATLAB](https://en.wikipedia.org/wiki/MATLAB), [Julia](https://en.wikipedia.org/wiki/Julia_(programming_language)), and others.
-* [Google Looker Studio](https://lookerstudio.google.com/navigation/reporting). [Looker Studio](https://en.wikipedia.org/wiki/Looker_Studio) is a free, web-based data visualization and reporting tool from Google [Cloud](https://cloud.google.com/looker/docs/studio) that allows users to create interactive dashboards and reports from various data sources.
 
 #### Web development oriented
 
