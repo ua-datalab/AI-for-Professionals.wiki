@@ -15,6 +15,7 @@ mindmap
     id(**Code Development**)
       Visual Studio Code
       Jupyter Notebooks
+      Marimo
     id(**Data Analysis Platforms**)
       KNIME
       OpenRefine
@@ -32,6 +33,9 @@ mindmap
       Duckdb
     id(**Data Visualization**)
       Data-to-Viz
+      Voyager
+      Flourish
+      datawrapper
       Google Looker Studio 
       PowerBI
       Plotly
