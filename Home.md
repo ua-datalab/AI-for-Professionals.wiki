@@ -109,7 +109,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 **Introduction:** You don't need a PhD in computer science or a big budget to start using powerful tools!
 
 #### A. Large Language Models (LLMs) & Conversational AI:
-* **Tool 1: ChatGPT (OpenAI) / Gemini (Google)**
+* **Tool 1: [ChatGPT (OpenAI)](https://chatgpt.com/) / [Gemini (Google)](https://gemini.google.com/) / [Claude (Anthropic)](https://claude.ai/)**
    * **Main Features:** Natural language understanding and generation, summarization, brainstorming, drafting text, answering questions.
    * **Practical Healthcare Applications:**
         * Drafting patient education materials (e.g., "Explain type 2 diabetes in simple terms for a brochure").
@@ -121,7 +121,7 @@ _Upon completion of this session and engagement with this resource, you will be 
         * **Example:**
             * _Weak Prompt:_ "Tell me about vaccination."
             * _Strong Prompt:_ "Act as a public health advisor. Create a list of 5 key benefits of childhood vaccination for parents of newborns, written in clear, empathetic language, suitable for a pamphlet. Each benefit should be one sentence."
-* **Tool 2: Perplexity AI**
+* **Tool 2: [PubMed Central](https://pmc.ncbi.nlm.nih.gov/) / [Perplexity AI](https://www.perplexity.ai/) / [Semantic Scholar](https://www.semanticscholar.org/)**
     * **Main Features:** Conversational search engine that provides answers with cited sources. Excellent for research and fact-finding.
     * **Practical Healthcare Applications:**
         * Quickly finding evidence-based information on specific health conditions or interventions.
@@ -139,10 +139,10 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 #### C. Basic Data Handling & Visualization (Spreadsheet Software):
 
-* **Tool: [Google Sheets](https://docs.google.com/spreadsheets/) / [Microsoft Excel (Online/Free versions)](https://www.microsoft.com/en-us/microsoft-365/excel)**
+* **Tool: [OpenRefine](https://openrefine.org/) / [Google Sheets](https://docs.google.com/spreadsheets/) / [Microsoft Excel (Online/Free versions)](https://www.microsoft.com/en-us/microsoft-365/excel)**
     * **Main Features:** Organizing data in tables, basic calculations (sum, average), creating simple charts (bar, pie, line).
     * **Practical Healthcare Applications:** Tracking patient appointments, managing small project budgets, creating simple dashboards for clinic metrics, and visualizing immunization rates over time.
-* **Tool: [Flourish](https://flourish.studio/) / [Datawrapper](https://www.datawrapper.de/)**
+* **Tool: [DataVoyager](https://vega.github.io/voyager/) / [Flourish](https://flourish.studio/) / [Datawrapper](https://www.datawrapper.de/)**
     * **Main Features:** Web-based tools for creating interactive and embeddable charts, maps, and tables with no coding. Generous free tiers.
     * **Practical Healthcare Applications:** Creating compelling visuals for public health reports, presentations, or websites (e.g., mapping disease prevalence, showing trends in health behaviors).
 
