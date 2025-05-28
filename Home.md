@@ -184,10 +184,10 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 * **Content:** Simple definitions of AI, Machine Learning (learning from data), and Large Language Models (understanding and generating text). Focus on what LLMs can do for them.
 * **Experiential Learning Use Cases (Non-Coding):**
-    * **LLM Task Brainstorm:** List 3 routine tasks in your public health role (e.g., drafting emails, summarizing meeting notes, finding information) where an LLM like ChatGPT could assist.
-    * **Prompt Practice - Summarization:** Take a short paragraph from a public health news article (provided). Use ChatGPT/Gemini with the prompt: "Summarize this text in one sentence for a busy public health official." Compare the output to the original.
-    * **Prompt Practice - Idea Generation:** Use ChatGPT/Gemini with the prompt: "Act as a health communication specialist. Brainstorm 5 catchy slogans for a campaign encouraging handwashing in primary schools."
-    * **AI Output Critique:** Given a short AI-generated text about a health topic, identify one strength and one potential area for improvement or fact-checking. (e.g., Is it too generic? Does it cite sources? Is the tone appropriate?).
+    1 **LLM Task Brainstorm:** List 3 routine tasks in your public health role (e.g., drafting emails, summarizing meeting notes, finding information) where an LLM like ChatGPT could assist.
+    2 **Prompt Practice - Summarization:** Take a short paragraph from a public health news article (provided). Use ChatGPT/Gemini with the prompt: "Summarize this text in one sentence for a busy public health official." Compare the output to the original.
+    3 **Prompt Practice - Idea Generation:** Use ChatGPT/Gemini with the prompt: "Act as a health communication specialist. Brainstorm 5 catchy slogans for a campaign encouraging handwashing in primary schools."
+    4 **AI Output Critique:** Given a short AI-generated text about a health topic, identify one strength and one potential area for improvement or fact-checking. (e.g., Is it too generic? Does it cite sources? Is the tone appropriate?).
     
 #### Module 5: Using Data & AI Wisely (Ethics, Bias, & Privacy)
 
