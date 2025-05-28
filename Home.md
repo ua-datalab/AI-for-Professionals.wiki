@@ -77,7 +77,7 @@ mindmap
 
 ### How to Use This Site: Guide on navigating modules, completing activities, and using resources.
 
-**"Start Your Journey Here"**  Button: Links to Learning Objectives or Session Overview.
+**"Start Your Journey Here"**:  :arrow_down: Links to [Learning Objectives](https://github.com/ua-datalab/AI-for-Professionals/wiki#learning-objectives) or jump to this [page Overview](https://github.com/ua-datalab/AI-for-Professionals/wiki#overview-decoding-data--ai-for-better-public-health).
 
 ***
 
@@ -99,12 +99,12 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 * The **"Why"**: Why data and AI are no longer just for tech experts but essential for all healthcare professionals.
     * Example: How rapid data analysis helped track COVID-19 spread and inform public response.
-* **What We'll Cover (Linking to Key Topics):** A roadmap of the session, emphasizing the non-coding, practical approach.
-    * Understanding the Language of Data
-    * Finding and Trusting Your Data
-    * Making Data Speak: The Power of Visuals
-    * Demystifying AI and Your New AI Assistant (LLMs)
-    * Using Data and AI Responsibly
+* **What We'll Cover:** A roadmap of the session, emphasizing the non-coding, practical approach.
+    * [Understanding the Language of Data](https://github.com/ua-datalab/AI-for-Professionals/wiki#module-1-what-is-data-really-data-literacy-basics)
+    * [Finding and Trusting Your Data](https://github.com/ua-datalab/AI-for-Professionals/wiki#module-2-finding-good-data-data-sources--quality)
+    * [Making Data Speak: The Power of Visuals](https://github.com/ua-datalab/AI-for-Professionals/wiki#module-3-making-data-speak-introduction-to-data-visualization)
+    * [Demystifying AI and Your New AI Assistant (LLMs)](https://github.com/ua-datalab/AI-for-Professionals/wiki#module-4-ai-unveiled-your-smart-assistant-intro-to-ai-ml--llms)
+    * [Using Data and AI Responsibly](https://github.com/ua-datalab/AI-for-Professionals/wiki#module-5-using-data--ai-wisely-ethics-bias--privacy)
 * **Focus on Empowerment:** This session is designed to give you the confidence to engage with data and AI tools, improving your daily work and contributions to public health.
 
 ***
