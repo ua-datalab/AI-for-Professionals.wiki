@@ -210,6 +210,8 @@ _Upon completion of this session and engagement with this resource, you will be 
     * "A Non-Statistician's Guide to Interpreting Data" (if a good one exists, or key principles).
     * Introductory articles on AI ethics from reputable sources (e.g., Alan Turing Institute, AI Now Institute).
     * Specific guides on using tools like Google Forms, Flourish (their own help sections).
+    * [A Guide to Data Literacy: How to Interpret Data in Media](https://ischoolonline.berkeley.edu/blog/beginners-guide-improving-data-literacy/). UC Berkeley, School of Information.
+    * 
 
 * Online Courses (Non-Coding Focus):
     * Links to relevant free courses on platforms like Coursera (audit mode), edX, or specialized public health training sites (e.g., "Data Literacy for All," "AI For Everyone").
