@@ -54,7 +54,7 @@ mindmap
       Research Rabbit
       SciSpace
       Scite
-      Semantic Search
+      Semantic Scholar
     id(**Project Documentation**)
       GitHub Pages
       Google Docs
