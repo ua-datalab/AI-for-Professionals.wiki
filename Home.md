@@ -29,6 +29,7 @@ mindmap
       NLTK
     id(**Geospatial Analysis**)
       QGIS
+      Felt
     id(**Databases**)
       Duckdb
     id(**Data Visualization**)
@@ -248,6 +249,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 * [Visual Studio Code (VS Code)](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Visual-Studio-Code). [Visual Studio Code](https://en.wikipedia.org/wiki/Visual_Studio_Code) is a free, cross-platform code editor developed by Microsoft. 
 * [Jupyter Notebooks](https://github.com/ua-datalab/AI-for-Public-Health-Professionals/wiki/Jupyter-Notebooks). A [Jupyter Notebook](https://en.wikipedia.org/wiki/Project_Jupyter) is a web-based interactive computing environment that allows users to create and share documents containing live code, equations, visualizations, and narrative text. 
+* [Marimo](https://marimo.io/). marimo is an [open-source](https://github.com/marimo-team/marimo) reactive notebook for Python — reproducible, git-friendly, SQL built-in, executable as a script, and shareable as an app.
 
 ### Data analysis platforms
 
@@ -295,6 +297,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 ### Geospatial applications
 
 * [QGIS](https://qgis.org/). [QGIS (formerly Quantum GIS)](https://en.wikipedia.org/wiki/QGIS) is a free and open-source Geographic Information System (GIS) software that allows users to create, analyze, and manage spatial data.
+* [Felt](https://felt.com/product). [Felt](https://help.felt.com/) is a software platform that enables users to easily create, visualize, analyze, and share maps online.
 
 ### Machine Learning / Deep Learning
 
