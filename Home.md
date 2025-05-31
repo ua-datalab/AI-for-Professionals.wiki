@@ -241,10 +241,12 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 * [Connected Papers](https://www.connectedpapers.com/). [Connected papers](https://libguides.library.arizona.edu/ai-researchers/connectedpapers), a web-based AI tool that helps researchers explore and discover academic papers in their field of interest. 
 * [Elicit](https://elicit.com/). [Elicit AI](https://libguides.library.arizona.edu/ai-researchers/elicit) is a free tool developed by Ought that helps researchers with various aspects of the research process, particularly literature reviews. 
-* [Perplexity](https://www.perplexity.ai/). [Perplexity AI](https://en.wikipedia.org/wiki/Perplexity_AI) is an artificial intelligence-powered search engine that aims to provide users with comprehensive and accurate answers to their questions. It
+* [Perplexity](https://www.perplexity.ai/). [Perplexity AI](https://en.wikipedia.org/wiki/Perplexity_AI) is an artificial intelligence-powered search engine that aims to provide users with comprehensive and accurate answers to their questions. 
+* [PubMed Central](https://pmc.ncbi.nlm.nih.gov/). [PubMed Central (PMC)](https://en.wikipedia.org/wiki/PubMed_Central) is a free digital archive of full-text biomedical and life sciences journal articles. It's a repository maintained by the U.S. National Library of Medicine (NLM), and many articles are made available for free access due to NIH funding policies. 
 * [Research Rabbit](https://researchrabbitapp.com/). [ResearchRabbit](https://www.jcu.edu.au/__data/assets/pdf_file/0008/1958831/Research-Rabbit-Overview.pdf) is a free, AI-powered online platform that helps researchers map and explore the literature in their field. 
 * [SciSpace](https://scispace.com/). [SciSpace](https://libguides.library.arizona.edu/ai-researchers/scispace) is an AI-powered research platform designed to help academics efficiently navigate scholarly literature. 
-* [Scite](https://scite.ai/). [Scite](https://libguides.library.arizona.edu/ai-researchers/scite) is an AI-powered research platform that helps users understand and evaluate research articles by providing context and classification for citations.  
+* [Scite](https://scite.ai/). [Scite](https://libguides.library.arizona.edu/ai-researchers/scite) is an AI-powered research platform that helps users understand and evaluate research articles by providing context and classification for citations. 
+* [Semantic Scholar](https://www.semanticscholar.org/).  [Semantic Scholar](https://en.wikipedia.org/wiki/Semantic_Scholar) is a free, AI-powered search engine and research tool that helps scientists and researchers discover and understand scientific literature. 
 
 ###  Generating ideas
 
