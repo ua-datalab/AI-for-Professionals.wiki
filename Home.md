@@ -300,6 +300,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 * [Data-to-Viz.com](https://www.data-to-viz.com/). From Data to Viz leads you to the most appropriate graph for your data. It links to the code to build it and lists common caveats you should avoid.
 * [dataVoyager](https://vega.github.io/voyager/). [Data Voyager](https://data-voyager.gitbook.io/voyager) is a data visualization tool that helps users explore and analyze data by combining manual and automated chart specification techniques.
+* [Datawrapper](https://www.datawrapper.de/). Datawrapper is a user-friendly web-based tool for creating and sharing data visualizations like charts, maps, and tables. 
 * [Exploratory](https://exploratory.io/). Exploratory’s Simple UI experience makes it possible for anyone to use Data Science to explore data quickly, discover deeper insights, and communicate effectively (Downloadable. Installs R).
 * [Google Looker Studio](https://lookerstudio.google.com/navigation/reporting). [Looker Studio](https://en.wikipedia.org/wiki/Looker_Studio) is a free, web-based data visualization and reporting tool from Google [Cloud](https://cloud.google.com/looker/docs/studio) that allows users to create interactive dashboards and reports from various data sources.
 * [RAWGraphs](https://www.rawgraphs.io/). [RAWGraphs](https://en.wikipedia.org/wiki/RAWGraphs) is a free, open-source web-based tool designed for creating data visualizations, particularly for designers and those who want to create custom visualizations without extensive coding. 
