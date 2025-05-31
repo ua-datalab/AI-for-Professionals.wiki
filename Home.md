@@ -123,7 +123,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 ### Open-Source Software & AI Tools (Non-Coder's Gateway)
 
 <details>
-  <summary>Introduction (Click me!)</summary>
+  <summary><b>Introduction (Click me!)</b></summary>
 
 **Introduction:** You don't need a PhD in computer science or a big budget to start using powerful tools!
 
@@ -172,7 +172,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 ### Key Topics & Experiential Learning Use Cases
 
 <details>
-  <summary>Learning Modules (Click me!)</summary>
+  <summary><b>Learning Modules (Click me!)</b></summary>
 
 #### Module 1: What is Data? (Data Literacy Basics)
 
@@ -230,7 +230,6 @@ _Upon completion of this session and engagement with this resource, you will be 
     * Introductory articles on AI ethics from reputable sources (e.g., Alan Turing Institute, AI Now Institute).
     * Specific guides on using tools like Google Forms, Flourish (their own help sections).
     * [A Guide to Data Literacy: How to Interpret Data in Media](https://ischoolonline.berkeley.edu/blog/beginners-guide-improving-data-literacy/). UC Berkeley, School of Information.
-    * 
 
 * Online Courses (Non-Coding Focus):
     * Links to relevant free courses on platforms like Coursera (audit mode), edX, or specialized public health training sites (e.g., "Data Literacy for All," "AI For Everyone").
@@ -238,6 +237,9 @@ _Upon completion of this session and engagement with this resource, you will be 
 * Glossary of Key Terms: Simple, clear definitions of terms used.
 
 ***
+
+<details>
+  <summary><b>Tools (Click me!)</b></summary>
 
 ## Tools
 
@@ -332,7 +334,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 * [spaCy](https://spacy.io/). [spaCy](https://en.wikipedia.org/wiki/SpaCy) is a free, open-source library for advanced Natural Language Processing (NLP) in [Python](https://en.wikipedia.org/wiki/Python_(programming_language)).
 * [NLTK](https://www.nltk.org/). [NLTK (Natural Language Toolkit)](https://en.wikipedia.org/wiki/Natural_Language_Toolkit) is a leading [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) library for working with human language data. 
 
-
+</details>
 ***
 
 Created: 04/29/2025 (C. Lizárraga)
