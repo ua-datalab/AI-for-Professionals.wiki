@@ -75,11 +75,12 @@ mindmap
 * Explore free, user-friendly AI and data tools.
 * Apply these concepts to real-world public health challenges through hands-on activities.
 * Navigate the ethical landscape of AI in healthcare.
-[**Presentation Slides**](https://docs.google.com/presentation/d/1oFkldvTR899ZIrZZlzNthQhcqkBlO5H-ay_5lLrTg0A/edit?usp=sharing)
+
+<p>[**Presentation Slides**](https://docs.google.com/presentation/d/1oFkldvTR899ZIrZZlzNthQhcqkBlO5H-ay_5lLrTg0A/edit?usp=sharing)
 
 ### How to Use This Site: Guide on navigating modules, completing activities, and using resources.
 
-**"Start Your Journey Here"**:  :arrow_down: Links to [Learning Objectives](https://github.com/ua-datalab/AI-for-Professionals/wiki#learning-objectives) or jump to this [page Overview](https://github.com/ua-datalab/AI-for-Professionals/wiki#overview-decoding-data--ai-for-better-public-health).
+**"Start Your Journey Here"**: [Learning Objectives](https://github.com/ua-datalab/AI-for-Professionals/wiki#learning-objectives) or jump to this [page Overview](https://github.com/ua-datalab/AI-for-Professionals/wiki#overview-decoding-data--ai-for-better-public-health).
 
 ***
 
