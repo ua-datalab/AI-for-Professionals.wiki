@@ -82,6 +82,9 @@ mindmap
 
 ***
 
+<details>
+  <summary>**Learning Objectives (Click me!)**</summary>
+
 ### Learning Objectives
 
 _Upon completion of this session and engagement with this resource, you will be able to:_
@@ -94,7 +97,12 @@ _Upon completion of this session and engagement with this resource, you will be 
 * Discuss ethical considerations and potential biases associated with using data and AI in public health.
 * Apply these concepts through practical, non-coding exercises simulating real-world public health scenarios.
 
+</details>
+
 ***
+
+<details>
+  <summary>**Overview (Click me!)**</summary>
 
 ### Overview: Decoding Data & AI for Better Public Health
 
@@ -107,6 +115,8 @@ _Upon completion of this session and engagement with this resource, you will be 
     * [Demystifying AI and Your New AI Assistant (LLMs)](https://github.com/ua-datalab/AI-for-Professionals/wiki#module-4-ai-unveiled-your-smart-assistant-intro-to-ai-ml--llms)
     * [Using Data and AI Responsibly](https://github.com/ua-datalab/AI-for-Professionals/wiki#module-5-using-data--ai-wisely-ethics-bias--privacy)
 * **Focus on Empowerment:** This session is designed to give you the confidence to engage with data and AI tools, improving your daily work and contributions to public health.
+
+</details>
 
 ***
 
