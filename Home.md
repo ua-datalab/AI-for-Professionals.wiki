@@ -83,7 +83,7 @@ mindmap
 ***
 
 <details>
-  <summary>**Learning Objectives (Click me!)**</summary>
+  <summary><b>Learning Objectives (Click me!)</b></summary>
 
 ### Learning Objectives
 
@@ -102,7 +102,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 ***
 
 <details>
-  <summary>**Overview (Click me!)**</summary>
+  <summary><b>Overview (Click me!)</b></summary>
 
 ### Overview: Decoding Data & AI for Better Public Health
 
@@ -121,6 +121,9 @@ _Upon completion of this session and engagement with this resource, you will be 
 ***
 
 ### Open-Source Software & AI Tools (Non-Coder's Gateway)
+
+<details>
+  <summary>Introduction (Click me!)</summary>
 
 **Introduction:** You don't need a PhD in computer science or a big budget to start using powerful tools!
 
@@ -162,13 +165,16 @@ _Upon completion of this session and engagement with this resource, you will be 
     * **Main Features:** Web-based tools for creating interactive and embeddable charts, maps, and tables with no coding. Generous free tiers.
     * **Practical Healthcare Applications:** Creating compelling visuals for public health reports, presentations, or websites (e.g., mapping disease prevalence, showing trends in health behaviors).
 
+</details>
+
 ***
 
 ### Key Topics & Experiential Learning Use Cases
 
-(Each topic below is a "Module" on the website)
+<details>
+  <summary>Learning Modules (Click me!)</summary>
 
-#### Module 1: What is Data, Really? (Data Literacy Basics)
+#### Module 1: What is Data? (Data Literacy Basics)
 
 * **Content:** Defining data, datasets, variables, data types (quantitative vs. qualitative). Importance of context. What is "Big Data" in simple terms?
 * **Experiential Learning Use Cases (Non-Coding):**
@@ -213,6 +219,8 @@ _Upon completion of this session and engagement with this resource, you will be 
     2. **Privacy Brainstorm:** A local clinic wants to share patient data for a research study on diabetes trends. What are 3 key privacy considerations or steps they must take before sharing? (e.g., de-identification, informed consent).
     3. **Bias Identification:** "An AI model is trained primarily on health data from one ethnic group to predict heart disease risk." Discuss potential bias if this model is then applied to a diverse population.
     4. **"Ethical AI" Checklist Creation:** Brainstorm a 3-5 point checklist of questions a public health professional should ask before adopting a new AI tool in their work (e.g., Where did the data come from? How is privacy protected? Has it been tested for fairness?).
+
+</details>
 
 ## References & Further Learning
 
