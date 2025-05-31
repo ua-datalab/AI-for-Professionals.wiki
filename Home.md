@@ -335,7 +335,8 @@ _Upon completion of this session and engagement with this resource, you will be 
 * [NLTK](https://www.nltk.org/). [NLTK (Natural Language Toolkit)](https://en.wikipedia.org/wiki/Natural_Language_Toolkit) is a leading [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) library for working with human language data. 
 
 </details>
-***
+
+<hr>
 
 Created: 04/29/2025 (C. Lizárraga)
 
