@@ -75,6 +75,7 @@ mindmap
 * Explore free, user-friendly AI and data tools.
 * Apply these concepts to real-world public health challenges through hands-on activities.
 * Navigate the ethical landscape of AI in healthcare.
+[**Presentation Slides**](https://docs.google.com/presentation/d/1oFkldvTR899ZIrZZlzNthQhcqkBlO5H-ay_5lLrTg0A/edit?usp=sharing)
 
 ### How to Use This Site: Guide on navigating modules, completing activities, and using resources.
 
