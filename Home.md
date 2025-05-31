@@ -220,19 +220,6 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 </details>
 
-## References & Further Learning
-
-* Curated Readings:
-    * Links to WHO, CDC, NIH pages on data, health statistics, AI in health.
-    * "A Non-Statistician's Guide to Interpreting Data" (if a good one exists, or key principles).
-    * Introductory articles on AI ethics from reputable sources (e.g., Alan Turing Institute, AI Now Institute).
-    * Specific guides on using tools like Google Forms, Flourish (their own help sections).
-    * [A Guide to Data Literacy: How to Interpret Data in Media](https://ischoolonline.berkeley.edu/blog/beginners-guide-improving-data-literacy/). UC Berkeley, School of Information.
-
-* Online Courses (Non-Coding Focus):
-    * Links to relevant free courses on platforms like Coursera (audit mode), edX, or specialized public health training sites (e.g., "Data Literacy for All," "AI For Everyone").
-
-* Glossary of Key Terms: Simple, clear definitions of terms used.
 
 ***
 
@@ -292,10 +279,13 @@ _Upon completion of this session and engagement with this resource, you will be 
 * [Papers with code Datasets](https://paperswithcode.com/datasets)
 * [University of California at Irvine](https://archive-beta.ics.uci.edu/ml/datasets)
 
-#### Healthcare
+#### Healthcare Datasets
 
 * [A synthetic healthcare dataset](https://github.com/imranbdcse/healthcaredatasets)
+* [Center for Disease Control and Prevention (CDC) - Datasets](https://open.cdc.gov/data.html)
 * [Global.health](https://global.health/)
+* [NIH-Supported Data Sharing Resources](https://www.nlm.nih.gov/NIHbmic/domain_specific_repositories.html)
+* [World Health Organization: Global Health Observatory](https://www.who.int/data/gho/data/indicators/indicators-index)
 * [Synthea: Synthetic Patient Generator](https://synthetichealth.github.io/synthea/) | ([GitHub](https://github.com/synthetichealth/synthea/blob/master/README.md))
 
 ### Data Visualization
@@ -333,13 +323,26 @@ _Upon completion of this session and engagement with this resource, you will be 
 * [spaCy](https://spacy.io/). [spaCy](https://en.wikipedia.org/wiki/SpaCy) is a free, open-source library for advanced Natural Language Processing (NLP) in [Python](https://en.wikipedia.org/wiki/Python_(programming_language)).
 * [NLTK](https://www.nltk.org/). [NLTK (Natural Language Toolkit)](https://en.wikipedia.org/wiki/Natural_Language_Toolkit) is a leading [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) library for working with human language data. 
 
+***
 
+## References & Further Learning
+
+* [**A Glossary of Terms in Artificial Intelligence for Healthcare**](https://www.sciencedirect.com/science/article/pii/S0749806324005838). S. Shamtej Singh Rana, Jacob S. Ghahremani, Joshua J. Woo, Ronald A. Navarro, Prem N. Ramkumar, Arthroscopy: The Journal of Arthroscopic & Related Surgery, Volume 41, Issue 2,
+2025, Pages 516-531, ISSN 0749-8063.
+* [A Guide to Data Literacy: How to Interpret Data in Media](https://ischoolonline.berkeley.edu/blog/beginners-guide-improving-data-literacy/). UC Berkeley, School of Information.
+* [Artificial Intelligence in healthcare](https://health.ec.europa.eu/ehealth-digital-health-and-care/artificial-intelligence-healthcare_en). Directorate of Health and Foos Safety, European Commission.
+* [Harnessing Artificial Intelligence for Health(https://www.who.int/teams/digital-health-and-innovation/harnessing-artificial-intelligence-for-health). World Health Organization. 
+* [Health Equity and Ethical Considerations in Using Artificial Intelligence in Public Health and Medicine](https://www.cdc.gov/pcd/issues/2024/24_0245.htm#contribAff). Dankwa-Mullan I., Prev Chronic Dis 2024;21:240245.
+* [Shaping the future of AI in healthcare through ethics and governance](https://www.nature.com/articles/s41599-024-02894-w). Bouderhem, R., Humanit Soc Sci Commun 11, 416 (2024).
+* [The potential for artificial intelligence in healthcare](https://www.sciencedirect.com/science/article/pii/S2514664524010592?via%3Dihub). Thomas Davenport, Ravi Kalakota. 
+Future Healthcare Journal, Volume 6, Issue 2, 2019, Pages 94-98, ISSN 2514-6645.
+* [6 ways AI is transforming healthcare](https://www.weforum.org/stories/2025/03/ai-transforming-global-health/). (2025) World Economic Forum.
 
 <hr>
 
 Created: 04/29/2025 (C. Lizárraga)
 
-Updated: 05/27/2025 (C. Lizárraga)
+Updated: 05/31/2025 (C. Lizárraga)
 
 [UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
