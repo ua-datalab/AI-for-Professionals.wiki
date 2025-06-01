@@ -76,7 +76,7 @@ mindmap
 * Apply these concepts to real-world public health challenges through hands-on activities.
 * Navigate the ethical landscape of AI in healthcare.
 
-**See:** <a href="https://docs.google.com/presentation/d/1oFkldvTR899ZIrZZlzNthQhcqkBlO5H-ay_5lLrTg0A/edit?usp=sharing"><b>Presentation Slides</b></a>
+:bookmark: **Please see:** <a href="https://docs.google.com/presentation/d/1oFkldvTR899ZIrZZlzNthQhcqkBlO5H-ay_5lLrTg0A/edit?usp=sharing"><b>Presentation Slides</b></a>
 
 ### How to Use This Site: Guide on navigating modules, completing activities, and using resources.
 
@@ -224,7 +224,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 ***
 
 
-## Tools
+## Toolkit
 
 ### Collaborative Research & Information Gathering
 
