@@ -275,16 +275,14 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 * [Data.gov](https://www.data.gov)
 * [Dataset Search Google](https://datasetsearch.research.google.com)
-* [Humdata HDX](https://data.humdata.org/dataset?vocab_Topics=disease)
-* [Kaggle Datasets](https://www.kaggle.com/datasets)
 * [Papers with code Datasets](https://paperswithcode.com/datasets)
-* [University of California at Irvine](https://archive-beta.ics.uci.edu/ml/datasets)
 
 #### Healthcare Datasets
 
 * [A synthetic healthcare dataset](https://github.com/imranbdcse/healthcaredatasets)
 * [Center for Disease Control and Prevention (CDC) - Datasets](https://open.cdc.gov/data.html)
 * [Global.health](https://global.health/)
+* [The Humanitarian Data Exchange (HDX)](https://data.humdata.org/dataset?vocab_Topics=disease)
 * [NIH-Supported Data Sharing Resources](https://www.nlm.nih.gov/NIHbmic/domain_specific_repositories.html)
 * [World Health Organization: Global Health Observatory](https://www.who.int/data/gho/data/indicators/indicators-index)
 * [Synthea: Synthetic Patient Generator](https://synthetichealth.github.io/synthea/) | ([GitHub](https://github.com/synthetichealth/synthea/blob/master/README.md))
