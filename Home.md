@@ -275,6 +275,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 * [Data.gov](https://www.data.gov)
 * [Dataset Search Google](https://datasetsearch.research.google.com)
+* [Humdata HDX](https://data.humdata.org/dataset?vocab_Topics=disease)
 * [Kaggle Datasets](https://www.kaggle.com/datasets)
 * [Papers with code Datasets](https://paperswithcode.com/datasets)
 * [University of California at Irvine](https://archive-beta.ics.uci.edu/ml/datasets)
