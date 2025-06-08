@@ -280,7 +280,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 #### Healthcare Datasets
 
 * [A synthetic healthcare dataset](https://github.com/imranbdcse/healthcaredatasets)
-# [Awesome Healthcare Datasets](https://github.com/geniusrise/awesome-healthcare-datasets)
+* [Awesome Healthcare Datasets](https://github.com/geniusrise/awesome-healthcare-datasets)
 * [Center for Disease Control and Prevention (CDC) - Datasets](https://open.cdc.gov/data.html)
 * [Global.health](https://global.health/)
 * [The Humanitarian Data Exchange (HDX)](https://data.humdata.org/dataset?vocab_Topics=disease)
