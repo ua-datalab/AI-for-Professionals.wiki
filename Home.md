@@ -86,7 +86,7 @@ mindmap
 ***
 
 <details>
-  <summary><b>Learning Objectives (Click me!)</b></summary>
+  <summary>:bookmark: <b>Learning Objectives (Click me!)</b></summary>
 
 ### Learning Objectives
 
@@ -105,7 +105,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 ***
 
 <details>
-  <summary><b>Overview (Click me!)</b></summary>
+  <summary>:bookmark: <b>Overview (Click me!)</b></summary>
 
 ### Overview: Decoding Data & AI for Better Public Health
 
@@ -171,7 +171,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 ### Key Topics & Experiential Learning Use Cases
 
 <details>
-  <summary><b>Learning Modules (Click me!)</b></summary>
+  <summary>:bookmark: <b>Learning Modules (Click me!)</b></summary>
 
 #### Module 1: What is Data? (Data Literacy Basics)
 
