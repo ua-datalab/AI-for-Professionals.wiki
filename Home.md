@@ -1,5 +1,5 @@
 
-# AI & Data in Public Health: A Non-Coder's Toolkit!
+# AI/ML & Data in Public Health: A Non-Coder's Toolkit!
 
 <!--
 <img src="https://github.com/ua-datalab/AI-for-Public-Health-Professionals/blob/main/images/Firefly_Healthcare1%20.jpg?raw=true" width=640>
@@ -8,11 +8,11 @@
 ***
 -->
 
-## AI Enhanced Tools
+## AI/ML Enhanced Tools
 
 ```mermaid
 mindmap
-  ((**AI Toolkit**))
+  ((**AI/ML Toolkit**))
     id(**Code Development**)
       Visual Studio Code
       Jupyter Notebooks
@@ -107,9 +107,9 @@ _Upon completion of this session and engagement with this resource, you will be 
 <details>
   <summary>:bookmark: <b>Overview (Click me!)</b></summary>
 
-### Overview: Decoding Data & AI for Better Public Health
+### Overview: Decoding Data & AI/ML for Better Public Health
 
-* The **"Why"**: Why data and AI are no longer just for tech experts but essential for all healthcare professionals.
+* The **"Why"**: Why data and AI/ML are no longer just for tech experts but essential for all healthcare professionals.
     * Example: How rapid data analysis helped track COVID-19 spread and inform public response.
 * **What We'll Cover:** A roadmap of the session, emphasizing the non-coding, practical approach.
     * [Understanding the Language of Data](https://github.com/ua-datalab/AI-for-Professionals/wiki#module-1-what-is-data-really-data-literacy-basics)
@@ -123,7 +123,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 ***
 
-### Open-Source Software & AI Tools (Non-Coder's Gateway)
+### Open-Source Software & AI/ML Tools (Non-Coder's Gateway)
 
 **Introduction:** You don't need a PhD in computer science or a big budget to start using powerful tools!
 
@@ -225,7 +225,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 ***
 
 
-## :pencil2:  :triangular_ruler: :clipboard: :scissors: :paperclip: AI Toolkit
+## :pencil2:  :triangular_ruler: :clipboard: :scissors: :paperclip: AI/ML Toolkit
 
 ### Collaborative Research & Information Gathering
 
