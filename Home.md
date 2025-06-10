@@ -1,3 +1,4 @@
+
 # AI & Data in Public Health: A Non-Coder's Toolkit!
 
 <!--
@@ -343,7 +344,9 @@ Future Healthcare Journal, Volume 6, Issue 2, 2019, Pages 94-98, ISSN 2514-6645.
 
 Created: 04/29/2025 (C. Lizárraga)
 
-Updated: 05/31/2025 (C. Lizárraga)
+Updated: 06/10/2025 (C. Lizárraga)
+
+[:books: :bookmark_tabs: **UArizona DataLab Learning Resources**](https://ua-datalab.github.io/)
 
 [UArizona DataLab](https://www.datascience.arizona.edu/education/uarizona-data-lab), Data Science Institute,
 University of Arizona. 
