@@ -225,7 +225,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 ***
 
 
-## Toolkit
+## :pencil2:  :triangular_ruler: :clipboard: :scissors: :paperclip: AI Toolkit
 
 ### Collaborative Research & Information Gathering
 
