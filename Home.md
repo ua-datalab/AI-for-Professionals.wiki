@@ -303,7 +303,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 * [The Humanitarian Data Exchange (HDX)](https://data.humdata.org/dataset?vocab_Topics=disease)
 * [NIH-Supported Data Sharing Resources](https://www.nlm.nih.gov/NIHbmic/domain_specific_repositories.html)
 * [World Health Organization: Global Health Observatory](https://www.who.int/data/gho/data/indicators/indicators-index)
-* [Synthea: Synthetic Patient Generator](https://synthetichealth.github.io/synthea/) | ([GitHub](https://github.com/synthetichealth/synthea/blob/master/README.md))
+* [**Synthea: Synthetic Patient Generator**](https://synthetichealth.github.io/synthea/) | ([GitHub](https://github.com/synthetichealth/synthea/blob/master/README.md))
 
 ### Data Visualization
 
