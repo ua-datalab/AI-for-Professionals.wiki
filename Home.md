@@ -331,7 +331,7 @@ _Upon completion of this session and engagement with this resource, you will be 
 
 ### Machine Learning / Deep Learning
 
-* [Scikit-Learn](https://scikit-learn.org/stable/). [Scikit-learn](https://en.wikipedia.org/wiki/Scikit-learn) is a free and open-source machine learning library for the [Python](https://en.wikipedia.org/wiki/Python_(programming_language) programming language.
+* [Scikit-Learn](https://scikit-learn.org/stable/). [Scikit-learn](https://en.wikipedia.org/wiki/Scikit-learn) is a free and open-source machine learning library for the [Python](https://en.wikipedia.org/wiki/Python_(programming_language)) programming language.
 * [PyTorch](https://pytorch.org/). [PyTorch](https://en.wikipedia.org/wiki/PyTorch) is an open-source machine learning framework based on the Torch library, primarily developed by Meta AI. It is used for applications such as computer vision and natural language processing. 
 * [Tensorflow](https://www.tensorflow.org/). [TensorFlow](https://en.wikipedia.org/wiki/TensorFlow) is a software library for machine learning and artificial intelligence. It can be used across a range of tasks, but is used mainly for training and inference of neural networks. It is one of the most popular deep learning frameworks, alongside others such as PyTorch.
 
